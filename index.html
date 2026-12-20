@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="es">
+<head><meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio CAS | Juan Manuel Escobar</title>
+<style>
+:root{--ink:#172923;--paper:#f6f4ec;--white:#fffdf7;--mint:#d9e7d0;--dark:#182d25;--lime:#e1ef94;--line:#d6d9cb;--muted:#52655c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'Segoe UI',sans-serif}header,main,footer{width:min(1120px,calc(100% - 36px));margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}header strong{letter-spacing:.11em}nav{display:flex;gap:16px;flex-wrap:wrap}a{color:inherit;text-underline-offset:4px}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #b95125;outline-offset:4px}.hero{display:grid;grid-template-columns:1.55fr 1fr;gap:32px;align-items:end;padding:66px 0 38px}.eyebrow{font-weight:700;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.04}h1{font-size:clamp(3.6rem,10vw,8rem);letter-spacing:-.075em}h2{font-size:clamp(2rem,5vw,3.7rem);letter-spacing:-.05em}h3{font-size:1.24rem}.hero p{max-width:38ch}.name{font-weight:700;margin-top:15px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.btn{display:inline-block;text-decoration:none;font-weight:700;padding:10px 15px;border-radius:8px;border:1px solid var(--ink);background:var(--dark);color:white}.secondary{color:var(--ink);background:transparent}.section{margin:20px 0 52px;scroll-margin-top:20px}.section-heading{margin-bottom:20px}.section-heading p{margin-top:9px}.game{padding:clamp(16px,4vw,36px);border-radius:18px;background:var(--dark);color:var(--white)}.game .eyebrow{color:var(--lime)}.gametop{display:flex;justify-content:space-between;gap:12px;align-items:center}.gametop output{white-space:nowrap;color:var(--lime)}.track{position:relative;margin:24px 0 10px;padding-top:55px}.track:before{content:'';position:absolute;left:12.5%;right:12.5%;height:2px;background:#799081;top:75px}.stops{display:grid;grid-template-columns:repeat(4,1fr);position:relative}.stop{background:none;color:inherit;border:0;display:grid;justify-items:center;gap:8px;padding:5px 0;font-size:clamp(.69rem,2.3vw,.96rem)}.dot{display:grid;place-items:center;width:32px;height:32px;border:2px solid #84958a;border-radius:100%;background:var(--dark);font-weight:700}.stop[aria-current=true] .dot,.stop.visited .dot{background:var(--lime);border-color:var(--lime);color:var(--ink)}.rover{position:absolute;top:0;left:12.5%;width:42px;height:33px;transform:translateX(-50%);transition:left .32s ease;color:var(--dark)}.rover svg{display:block;width:100%;height:100%}.game-controls{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}.game-controls button{border:1px solid #8da69a;background:transparent;color:white;border-radius:7px;padding:7px 13px}.game-controls button:disabled{opacity:.42;cursor:default}.game-controls .primary{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:700}.stage{border-top:1px solid #6f897b;padding-top:16px;min-height:100px}.stage p{color:#e0e8da}.cards,.months{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.card,.month{padding:18px 20px;border:1px solid var(--line);background:var(--white);border-radius:11px}.card p{margin:4px 0 10px}.month ol,.stage ul{margin:8px 0 0;padding-left:22px}.month li,.stage li{margin:.32rem 0}.month small{display:block;margin-top:10px}.formal{padding-top:8px}.formal h3+div{margin-top:10px}.formal .months{margin-top:12px}.project{display:grid;grid-template-columns:minmax(155px,28%) 1fr;align-items:center;gap:22px;background:var(--mint);padding:18px;border-radius:12px;margin-top:14px}.project img{display:block;width:100%;height:210px;object-fit:contain;background:var(--dark);border-radius:8px}.project p{margin:5px 0 12px}.bio{border-top:1px solid var(--line);padding-top:24px}.bio p{max-width:62ch;margin-top:9px}footer{padding:20px 0 40px;border-top:1px solid var(--line);color:var(--muted)}@media(max-width:650px){header{align-items:flex-start;flex-direction:column} .hero{grid-template-columns:1fr;gap:12px;padding-top:38px}.cards,.months{grid-template-columns:1fr}.project{grid-template-columns:1fr}.project img{height:175px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+<style>
+.bio{padding-top:44px}.bio .bio-heading{margin-bottom:28px}.bio .bio-heading h2{max-width:740px;font-size:clamp(2.5rem,5.5vw,4.8rem);margin:9px 0 15px}.bio .bio-lead{font-size:1.1rem;color:var(--muted);max-width:760px;line-height:1.7}.bio-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(245px,30%);gap:26px;align-items:start}.bio-intro{background:var(--white);border:1px solid var(--line);border-radius:13px;padding:clamp(18px,3vw,36px)}.bio-intro h3{font:normal clamp(1.7rem,3vw,2.3rem)/1.1 Georgia,serif;margin-bottom:15px}.bio .bio-intro p{max-width:none;line-height:1.78;font-size:1rem;margin:0 0 17px}.bio .bio-intro p:last-child{margin-bottom:0}.bio-profile{border-radius:13px;overflow:hidden;border:1px solid #c9d5c5;background:#e1e9d9;position:sticky;top:18px}.bio-profile-top{padding:23px;background:linear-gradient(145deg,#1c3228,#2e493b);color:#f5f4ea}.bio-monogram{display:grid;place-items:center;width:54px;height:54px;border:1px solid #c9e6b7;border-radius:50%;font:italic 700 22px Georgia,serif;margin-bottom:14px;color:#dcecb6}.bio-profile-top .eyebrow{color:#d6e7bd;font-size:.69rem}.bio-profile-name{font:normal 1.85rem/1.16 Georgia,serif;margin:11px 0 2px;letter-spacing:-.025em}.bio-facts{padding:8px 21px 18px;margin:0}.bio-facts div{padding:11px 0;border-bottom:1px solid #bcccba}.bio-facts div:last-child{border:0}.bio-facts dt{color:#526c59;font-weight:750;font-size:.74rem;text-transform:uppercase;letter-spacing:.07em}.bio-facts dd{font-size:.93rem;line-height:1.55;margin:3px 0 0;color:#1b3326}
+.life-timeline{margin-top:38px;background:#e9ecdf;border:1px solid #cdd7c6;border-radius:15px;padding:clamp(17px,3.6vw,35px)}.life-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:24px}.life-head h3,.bio-outlook h3{font:normal clamp(1.9rem,3.75vw,3rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:7px 0 10px}.bio .life-head p{margin:0;color:#52665a;line-height:1.5}.life-all-btn{border:1px solid #6b8776;border-radius:7px;color:#273d30;background:transparent;padding:10px 14px;font-weight:700;white-space:nowrap;font-size:.82rem}.life-all-btn:hover{background:#d1e0cc}.life-nav{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:7px;margin:0 0 20px}.life-nav button{background:#f8f8ef;border:1px solid #c6d0be;padding:9px 4px;color:#395343;border-radius:7px;font-size:.87rem;font-weight:700;transition:background .2s,color .2s}.life-nav button:hover{border-color:#3f684e;background:#d7e3cf}.life-nav button[aria-pressed=true]{background:#20392d;color:#f8f9ed;border-color:#20392d;box-shadow:0 4px 12px #20392d26}.life-nav button[data-empty="true"]{font-weight:500;color:#6a776e}.life-nav button[data-empty="true"][aria-pressed=true]{color:#fff}
+.life-current{display:grid;grid-template-columns:minmax(160px,32%) minmax(0,1fr);border-radius:11px;overflow:hidden;background:#fffdf7;border:1px solid #becdbc;min-height:240px}.life-year-pane{padding:clamp(18px,3vw,32px);background:#263e33;color:#e4efdb;display:flex;flex-direction:column;justify-content:center;gap:9px}.life-year-pane strong{font:normal clamp(3.2rem,5.2vw,5.2rem)/1 Georgia,serif;letter-spacing:-.05em}.life-year-pane span{font-size:.75rem;font-weight:700;letter-spacing:.095em;text-transform:uppercase;color:#d5e7bb}.life-year-pane div{font-size:.87rem;color:#d4e3cd;line-height:1.4}.life-details{padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;justify-content:center}.life-details h4{font:normal clamp(1.6rem,3vw,2.2rem)/1.12 Georgia,serif;letter-spacing:-.025em;margin:0 0 10px}.bio .life-details p{margin:0 0 18px;color:#3c5246;line-height:1.7;max-width:none}.life-controls{display:flex;justify-content:space-between;gap:12px;margin-top:auto}.life-controls button{background:#e0ead8;color:#264737;border:1px solid #bdceba;border-radius:7px;padding:8px 13px;font-weight:700;font-size:.84rem}.life-controls button:disabled{opacity:.4;cursor:default}.life-all[hidden]{display:none!important}.life-all{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:17px}.life-all article{padding:17px;border-radius:9px;background:#f8f8ee;border:1px solid #d0dbca}.life-all article .year{font-weight:800;color:#3c644c;font-size:1.02rem}.life-all article h4{font:normal 1.4rem/1.2 Georgia,serif;margin:7px 0}.bio .life-all p{font-size:.91rem;color:#4f6455;line-height:1.65;margin:7px 0 0;max-width:none}.life-all article.is-empty{background:#f0f2e8}.bio-outlook{margin:35px 0 28px}.bio-pillar-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.bio-pillar-grid article{border:1px solid #d1dacb;background:var(--white);padding:20px;border-radius:11px}.bio-pillar-mark{font-size:.81rem;font-weight:800;color:#527a5b;margin-bottom:9px}.bio-pillar-grid h4{font:normal 1.65rem Georgia,serif;margin:0 0 9px}.bio .bio-pillar-grid p{font-size:.94rem;line-height:1.66;color:#4a5d50;margin:0;max-width:none}.bio-next{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#dce8d3;border:1px solid #c9d8c3;border-radius:11px;padding:20px 22px}.bio-next h3{font:normal 1.65rem Georgia,serif;margin:0 0 4px}.bio .bio-next p{font-size:.95rem;color:#415946;max-width:none;margin:0}.bio-next .btn{flex-shrink:0;white-space:nowrap}
+@media(max-width:850px){.bio-layout{grid-template-columns:1fr}.bio-profile{position:static;display:grid;grid-template-columns:1fr 1.4fr}.bio-facts{padding-top:2px}.bio-pillar-grid{grid-template-columns:1fr}.life-nav{grid-template-columns:repeat(6,minmax(0,1fr))}.bio .bio-intro p{font-size:.96rem}}@media(max-width:560px){.bio-profile{display:block}.life-head{flex-direction:column;gap:10px}.life-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.life-nav button{padding:8px 3px;font-size:.83rem}.life-current{grid-template-columns:1fr;min-height:0}.life-year-pane{padding:16px 20px;gap:5px}.life-year-pane strong{font-size:3.2rem}.life-year-pane div{font-size:.8rem}.life-details{min-height:220px}.life-all{grid-template-columns:1fr}.bio-next{align-items:flex-start;flex-direction:column}.bio-next .btn{white-space:normal}.bio .bio-heading h2{font-size:2.7rem}.bio{padding-top:24px}}@media print{.bio-profile{position:static}.life-nav,.life-controls,.life-all-btn,.life-current,.bio-next{display:none!important}.life-all[hidden],.life-all{display:grid!important;grid-template-columns:1fr 1fr}.life-all article,.bio-pillar-grid article{break-inside:avoid}.bio-layout{display:block}.bio-profile{margin-top:16px}.bio .bio-intro p{font-size:12pt}}
+.bio-memory{margin:20px 0 0;padding:0}.bio-memory button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}.bio-memory img{display:block;width:100%;height:auto;border-radius:12px}.bio-memory figcaption{font-size:.8rem;line-height:1.4;opacity:.75;margin-top:8px}
+</style>
+<style>
+.game{background:linear-gradient(135deg,#182d25,#233d32 65%,#182e29);box-shadow:0 17px 55px #263a2621}.track:before{left:10%;right:10%}.stops{grid-template-columns:repeat(5,1fr)}.rover{left:10%}.gametop{flex-wrap:wrap}.gametop output{font-size:.95rem}.game .stage{padding-top:21px}.station-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:16px}.station-head h3{font:normal 1.85rem Georgia,serif}.station-head p{font-size:.90rem}.station-counter{font-size:.8rem;color:#d7e9b6;white-space:nowrap}.mission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mission-card{display:flex;flex-direction:column;gap:6px;border-radius:12px;border:1px solid #a2b8aa4d;background:#12281ee0;position:relative;overflow:hidden;padding:17px 17px 16px;border-top:4px solid var(--tone)}.mission-card:after{content:"";position:absolute;width:140px;height:140px;right:-70px;top:-70px;background:var(--tone);border-radius:50%;opacity:.07;pointer-events:none}.mission-top{display:flex;justify-content:space-between;gap:6px;align-items:center}.mission-tag{font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:var(--tone);font-weight:700}.mission-done{font-size:.7rem;color:#dce9cb}.mission-card h4{font:normal 1.85rem/1.05 Georgia,serif;letter-spacing:-.035em;margin:5px 0 0}.mission-card .mission-subject{font-size:.93rem;font-weight:650;color:#f3f2df;margin:0}.mission-card .mission-kind{font-size:.8rem;color:#c6d2c2;margin:0 0 10px;min-height:22px}.mission-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.mission-actions button{border-radius:6px;border:1px solid var(--tone);padding:8px 12px;font-weight:700;font-size:.84rem}.mission-play{background:var(--tone);color:#172923}.mission-read{background:transparent;color:var(--tone)}.mission-actions button:hover{filter:brightness(1.16)}.formal-list{display:grid;gap:8px;margin-top:12px}.formal-entry{display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:transparent;border:1px solid #cdd7c9;border-radius:8px;padding:9px 12px;text-align:left;width:100%;color:var(--ink)}.formal-entry:hover{background:#dce7d6}.formal-entry small{color:#5c7264;margin:1px 0;font-size:.77rem;font-weight:650}.formal-entry span{font-size:.9rem;font-weight:600}.dialog{border:0;border-radius:13px;background:#10191b;box-shadow:0 20px 80px #0007;color:white;padding:0}.dialog::backdrop{background:#0c1719d9;backdrop-filter:blur(8px)}#episode-dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border-radius:0;overflow:hidden}#episode-dialog[open]{display:flex;flex-direction:column}#episode-bar{height:58px;flex-shrink:0;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:8px 20px;background:#111c22;border-bottom:1px solid #ffffff22;color:#eef1eb}.episode-brand{min-width:0}.episode-brand strong{display:block;font-size:.95rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.episode-brand small{display:block;font-size:.73rem;color:#b9c3bf;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.episode-bar-actions{display:flex;gap:8px;flex-shrink:0}.episode-bar-actions button,.dialog-close{padding:8px 12px;border:1px solid #a2b8ac6e;border-radius:7px;background:transparent;color:inherit;font-size:.8rem;font-weight:700}#episode-frame{border:0;width:100%;flex:1;min-height:0;background:#10191b}#episode-loading{flex:1;display:grid;place-items:center;color:#d8e5d7;font-size:1.1rem;padding:25px}#episode-frame[hidden],#episode-loading[hidden]{display:none!important}.episode-open{overflow:hidden}#reflection-dialog{width:min(850px,calc(100% - 24px));max-height:90vh;padding:0;background:#f6f4ec;color:var(--ink);overflow:auto}.reflection-bar{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;background:#dfe9d8;padding:12px 20px;z-index:1;font-size:.8rem;font-weight:700;letter-spacing:.05em}.reflection-bar button{background:#20382d;color:#f6f4ec}.reflection-contents{padding:24px 30px 34px}.reflection-title{font-size:clamp(1.8rem,5vw,3rem);margin:9px 0 23px}.formal-meta{font-size:.8rem;font-weight:700;color:#53735e;text-transform:uppercase;letter-spacing:.05em}.reflection-contents h3{font-size:1.1rem;margin:16px 0 5px}.reflection-text{white-space:pre-line;line-height:1.65;font-size:.95rem}.reflection-foot{border-top:1px solid #bacfb7;color:#55685b;font-size:.8rem;margin-top:24px;padding-top:12px}.source-link{display:inline-block;margin-top:7px;font-weight:700;font-size:.8rem}
+@media(max-width:650px){.mission-grid{grid-template-columns:1fr}.mission-card h4{font-size:1.55rem}.station-head{align-items:flex-start}.station-head h3{font-size:1.5rem}.stop{font-size:.68rem}.dot{width:29px;height:29px}.game-controls button{font-size:.77rem;padding:6px 9px}.reflection-contents{padding:20px}.episode-brand small{display:none}#episode-bar{padding:7px 10px;height:54px}.episode-bar-actions button{font-size:.73rem;padding:7px 9px}}
+</style>
+<style>
+.evidence-section{border-top:1px solid var(--line);padding-top:26px}.evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.evidence-card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}.evidence-card.photo-card{grid-column:1/-1}.evidence-card .evidence-kind{font-size:.71rem;color:#53705d;text-transform:uppercase;font-weight:750;letter-spacing:.08em;margin-bottom:5px}.evidence-card h3{font:normal clamp(1.55rem,3vw,2.15rem)/1.05 Georgia,serif;margin-bottom:8px}.evidence-card p{font-size:.92rem;color:#41574b;line-height:1.6}.evidence-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0 4px}.evidence-photos figure{margin:0;min-width:0}.evidence-photos button{width:100%;height:clamp(140px,23vw,290px);display:block;padding:0;border:1px solid #c6d3c3;border-radius:9px;overflow:hidden;background:#172923;cursor:zoom-in}.evidence-photos button img{width:100%;height:100%;object-fit:contain;display:block}.evidence-photos figcaption{font-size:.8rem;color:var(--muted);margin-top:6px;line-height:1.4}.evidence-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.evidence-actions button,.evidence-actions a{display:inline-block;padding:9px 12px;background:#263f32;border-radius:7px;color:#fffdf7;text-decoration:none;font-size:.82rem;border:1px solid #263f32;font-weight:700}.evidence-code{margin-top:12px;border:1px solid #cdd8cd;border-radius:8px;overflow:hidden}.evidence-code summary{padding:10px 12px;font-size:.85rem;font-weight:700;cursor:pointer;background:#e4eddf}.evidence-code pre{font:12px/1.65 Consolas,monospace;overflow:auto;max-height:330px;margin:0;padding:13px 15px;white-space:pre;background:#182c24;color:#e7efdc}.evidence-quote{font-size:.86rem;border-left:3px solid #8da78f;margin:11px 0 0;padding:5px 0 5px 12px;color:#425b4b}.evidence-in-reflection{border-top:1px solid var(--line);margin-top:25px;padding-top:18px}.evidence-in-reflection>.evidence-card{padding:0;background:transparent;border:0}.evidence-in-reflection h3{font-size:1.35rem}.evidence-in-reflection .evidence-photos button{height:170px}.evidence-lightbox{padding:0;max-width:min(1000px,94vw);max-height:94vh;background:#101d19;color:white;border:0;border-radius:10px}.evidence-lightbox::backdrop{background:#08140fe6}.evidence-lightbox[open]{display:flex;flex-direction:column}.evidence-lightbox header{width:100%;padding:10px 14px;display:flex;justify-content:space-between;border:0;font-size:.85rem;gap:12px}.evidence-lightbox header button{background:transparent;color:white;border:1px solid #8ba397;border-radius:6px;padding:8px 11px}.evidence-lightbox img{width:auto;max-width:100%;max-height:76vh;object-fit:contain;display:block;margin:auto}.evidence-lightbox p{padding:10px 15px;color:#dfe9d9;font-size:.85rem}.evidence-link-note{margin-top:10px}.evidence-count{font-size:.85rem;color:var(--muted)}@media(max-width:650px){.evidence-grid{grid-template-columns:1fr}.evidence-card{padding:15px}.evidence-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.evidence-photos button{height:175px}.evidence-in-reflection .evidence-photos button{height:145px}}
+@media print{.evidence-photos button{height:180px}.evidence-actions{display:none}.evidence-card{break-inside:avoid}.evidence-section{display:block}}
+.evidence-attachment{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;background:#e8eee4;border-radius:8px;padding:12px;align-items:center}.evidence-attachment strong{width:100%;font-size:.89rem;margin-bottom:3px}.evidence-attachment button{border:1px solid #264535;border-radius:7px;background:#264535;color:white;padding:9px 12px;font:inherit;font-size:.8rem;cursor:pointer}.evidence-attachment button:last-of-type{background:transparent;color:#264535}.evidence-video{width:100%;max-height:400px;background:#151e18;border-radius:7px}.evidence-quote{white-space:pre-wrap}
+</style>
+</head>
+<body>
+<header><strong>CAS / 11B</strong><nav aria-label="Secciones"><a href="#formal">Portafolio formal</a><a href="#recorrido">Recorrido jugable</a><a href="#evidencias">Evidencias</a><a href="#historia">Mi historia</a></nav></header>
+<main>
+<div class="hero"><div><div class="eyebrow">Creatividad · Actividad · Servicio</div><h1>Portafolio CAS</h1><p class="name">Juan Manuel Escobar Manrique</p></div><div><p>Registro, trayectorias, reflexiones y proyecto CAS de septiembre a diciembre. Explora catorce experiencias interactivas desde el recorrido jugable.</p><div class="actions"><a class="btn" href="#formal">Ver portafolio completo</a><a class="btn secondary" href="#recorrido">Jugar el recorrido</a></div></div></div>
+<section class="section game" id="recorrido" tabindex="0" aria-labelledby="game-title">
+<div class="gametop"><div><div class="eyebrow">Septiembre a diciembre · Proyecto CAS</div><h2 id="game-title">Recorrido jugable</h2></div><output id="progress" aria-live="polite">0 / 14 exploradas</output></div>
+<div class="track"><div class="rover" id="rover" aria-hidden="true"><svg viewBox="0 0 44 34"><rect x="3" y="17" width="38" height="10" rx="4" fill="#d9e7d0"/><rect x="9" y="8" width="26" height="13" rx="3" fill="#e1ef94"/><circle cx="13" cy="27" r="6" fill="#e1ef94" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="27" r="6" fill="#e1ef94" stroke="currentColor" stroke-width="2"/><path d="M22 9V2h6" fill="none" stroke="#e1ef94" stroke-width="2"/></svg></div><div class="stops" id="stops"></div></div>
+<div class="game-controls"><button id="prev" type="button" aria-label="Mes anterior">←</button><button id="open" class="primary" type="button">Jugar primera experiencia →</button><button id="next" type="button" aria-label="Mes siguiente">→</button><button id="reset" type="button">Reiniciar</button></div>
+<div class="stage" id="stage" aria-live="polite"><p>Usa las flechas o toca un mes para mover el robot. Pulsa <strong>Abrir estación</strong> o Espacio para descubrir sus reflexiones.</p></div>
+</section>
+<section class="section formal" id="formal" aria-labelledby="formal-title">
+<div class="section-heading"><div class="eyebrow">Consulta directa</div><h2 id="formal-title">Portafolio formal</h2></div>
+<div class="cards">
+<article class="card"><h3>Registro de experiencias</h3><p>Tabla de experiencias CAS con las cuatro firmas incorporadas.</p><a href="https://docs.google.com/document/d/1HUsiUuNCKq_InX2tXWW1NA3UXRhZTSuY/edit" target="_blank" rel="noopener">Abrir registro firmado ↗</a></article>
+<article class="card"><h3>Trayectorias CAS</h3><p>Siete trayectorias de Creatividad, Actividad, Servicio y experiencias combinadas.</p><a href="https://drive.google.com/drive/u/1/folders/1m1rM4agro61XAqQyQgEtPV4VEmgDHiJS" target="_blank" rel="noopener">Abrir carpeta del portafolio · 02 Trayectorias ↗</a></article>
+</div>
+<h3 style="margin-top:20px">Reflexiones y experiencias</h3><p>Consulta directamente los textos de las reflexiones y los resúmenes de los proyectos. Los documentos originales se conservan como evidencia.</p><div class="months" id="months"></div>
+<article class="project"><img src="data:image/jpeg;base64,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" alt="Prototipo del robot de sumo con ruedas, chasis y portabaterías visibles"><div><div class="eyebrow">Proyecto CAS</div><h3>Robot de sumo</h3><p>Fase de investigación del proyecto con Jose Miguel Gonzales. El documento contiene el diagnóstico, los objetivos y cuatro fotografías del montaje.</p><a href="https://docs.google.com/document/d/1lXZa8G68Sfk2bkLHX77PxqZHhjQ3TKOF/edit" target="_blank" rel="noopener">Abrir proyecto y evidencias ↗</a></div></article>
+</section>
+<section class="section evidence-section" id="evidencias" aria-labelledby="evidence-title">
+  <div class="section-heading">
+    <div class="eyebrow">REGISTRO DEL PROCESO</div>
+    <h2 id="evidence-title">Evidencias</h2>
+    <p>Fotografías del proyecto, capturas de los productos digitales originales y materiales de preparación que acompañan mis reflexiones.</p>
+  </div>
+  <div id="evidence-gallery" class="evidence-grid"></div>
+</section>
+<section class="section bio" id="historia" aria-labelledby="historia-title">
+  <div class="bio-heading">
+    <div class="eyebrow">Mi historia · 2010–2026</div>
+    <h2 id="historia-title">El camino que me trajo hasta aquí</h2>
+    <p class="bio-lead">El deporte, los videojuegos, el arte y la tecnología han sido parte de mi crecimiento. Cada etapa me ha ayudado a descubrir lo que soy capaz de hacer y a construir mis proyectos para el futuro.</p>
+  </div>
+  <div class="bio-layout">
+    <article class="bio-intro">
+      <h3>Sobre mí</h3>
+      <p>Soy Juan Manuel Escobar Manrique. Nací el 18 de mayo de 2010 en Cali, Colombia. Durante mi infancia viví en distintos lugares, entre ellos Bogotá, San Joaquín, El Ingenio y Jamundí, hasta llegar a Alfaguara, donde vivo actualmente. Mi familia ha sido una parte fundamental de mi vida. Hemos tenido una buena estabilidad económica, aunque también vivimos una etapa en la que las cosas se dificultaron un poco. Afortunadamente, logramos salir adelante sin que se convirtiera en una situación grave.</p>
+      <p>Desde muy pequeño, el deporte ocupó un lugar importante en mi vida. A los cuatro años mi papá me inscribió en fútbol y desde entonces empecé a sentir una gran pasión por este deporte. A los seis años ya jugaba en la categoría sub-14. Entrené en Frankie Oviedo hasta que cerró; después probé el karate durante unos meses, pero regresé al fútbol en Univalle y finalmente en Julián Vásquez, donde permanecí tres años. Una lesión en una mano marcó un cambio en mi trayectoria y me llevó a iniciar el tenis de mesa. Tres meses después ingresé a la Liga del Valle y, en aproximadamente dos años, conseguí el tercer puesto nacional en dobles. También alcancé el cuarto puesto en un torneo de la Liga del Valle en el que estuve cerca de ganar un premio de 250.000 pesos.</p>
+      <p>Otra de mis grandes pasiones siempre han sido los videojuegos. Primero los veía como una forma de divertirme y de retarme a mí mismo; con el tiempo empecé a preguntarme cómo se construían. En los últimos años me he adentrado en la programación de videojuegos y, a partir de ella, en otras áreas de la tecnología, como el desarrollo web, la inteligencia artificial y la robótica. También descubrí que tengo facilidad para el teatro, lo que me motivó a desarrollar una faceta artística y expresiva que antes no conocía tanto.</p>
+      <p>Durante mucho tiempo mi mayor sueño fue convertirme en futbolista profesional. Hoy tengo nuevas aspiraciones: quiero crear un videojuego que pueda llegar a muchas personas, que genere los recursos necesarios para sostenerse y que en el futuro me permita apoyar económicamente a mi familia. Me gustaría seguir estudiando y creciendo en el campo de la ingeniería y la programación, sin dejar de lado las actividades que disfruto.</p>
+      <p>Desde mi infancia he compartido con mi familia experiencias que se relacionan con la creatividad, la actividad y el servicio. Al mirar hacia atrás, reconozco cómo los deportes me han enseñado disciplina, las actividades artísticas me han dado una forma diferente de expresarme y la tecnología me permite transformar mis ideas en proyectos. A través de CAS quiero seguir desarrollando esas habilidades, enfrentar nuevos desafíos y aportar a otras personas con lo que sé hacer.</p>
+    </article>
+    <aside class="bio-profile" aria-label="Perfil personal">
+      <div class="bio-profile-top"><span class="bio-monogram" aria-hidden="true">JM</span><div class="eyebrow">Juan Manuel Escobar</div><div class="bio-profile-name">Deportista.<br>Creador.<br>Programador.</div></div>
+      <dl class="bio-facts">
+        <div><dt>Origen</dt><dd>Cali, Colombia</dd></div>
+        <div><dt>Nacimiento</dt><dd>18 de mayo de 2010</dd></div>
+        <div><dt>Pasiones</dt><dd>Fútbol · tenis de mesa · videojuegos · teatro · programación</dd></div>
+        <div><dt>Logro deportivo</dt><dd>3.er puesto nacional en dobles de tenis de mesa</dd></div>
+        <div><dt>Meta</dt><dd>Crear un videojuego propio y contribuir al bienestar de mi familia.</dd></div>
+      </dl>
+    </aside>
+  </div>
+  <section class="life-timeline" aria-labelledby="vida-title">
+    <div class="life-head"><div><div class="eyebrow">Mi recorrido personal</div><h3 id="vida-title">Una vida de experiencias</h3><p>Selecciona un año para conocer lo que recuerdo de esa etapa.</p></div><button type="button" id="life-toggle" class="life-all-btn" aria-expanded="false" aria-controls="life-all">Ver todos los años</button></div>
+    <div id="life-nav" class="life-nav" aria-label="Seleccionar año"></div>
+    <article id="life-current" class="life-current" aria-live="polite">
+      <div class="life-year-pane"><span id="life-age"></span><strong id="life-year"></strong><div id="life-theme"></div></div>
+      <div class="life-details"><h4 id="life-title"></h4><p id="life-story"></p><div class="life-controls"><button id="life-prev" type="button">← Anterior</button><button id="life-next" type="button">Siguiente →</button></div></div>
+    </article>
+    <div id="life-year-evidence" class="evidence-grid" style="margin-top:18px" hidden aria-label="Fotografías de la etapa seleccionada"></div>
+    <div id="life-all" class="life-all" hidden></div>
+    <div id="life-evidence-gallery" class="evidence-grid" style="margin-top:18px" aria-label="Fotografías de mi trayectoria personal"></div>
+  </section>
+  <div class="bio-outlook">
+    <div class="eyebrow">Quién soy y hacia dónde voy</div><h3>Mis intereses y mi propósito</h3>
+    <div class="bio-pillar-grid">
+      <article><div class="bio-pillar-mark">01</div><h4>Actividad</h4><p>El fútbol y el tenis de mesa son dos etapas que me enseñaron a esforzarme por objetivos, competir, superar obstáculos y adaptarme a cambios. Quiero conservar la actividad física en mi vida y volver a disfrutar del deporte con frecuencia.</p></article>
+      <article><div class="bio-pillar-mark">02</div><h4>Creatividad</h4><p>El teatro, la programación, el desarrollo de videojuegos y la robótica son formas de llevar mis ideas a la realidad. Quiero ampliar mis conocimientos, experimentar con nuevos proyectos y convertir mis intereses en habilidades para el futuro.</p></article>
+      <article><div class="bio-pillar-mark">03</div><h4>Servicio</h4><p>Las experiencias que he vivido con mi familia y las oportunidades de colaborar con los demás me recuerdan que mis habilidades también pueden tener un impacto positivo. Quiero aprovechar lo que aprenda para aportar a mi comunidad.</p></article>
+    </div>
+  </div>
+  <div class="bio-next"><div><h3>Mi historia continúa</h3><p>Las experiencias de CAS de 2026 forman parte del siguiente capítulo de mi recorrido.</p></div><a class="btn" href="#recorrido">Explorar mis experiencias →</a></div>
+</section>
+
+</main>
+<footer>Juan Manuel Escobar Manrique · Portafolio CAS · 11B</footer>
+<dialog class="dialog" id="episode-dialog" aria-label="Experiencia jugable">
+<div id="episode-bar"><div class="episode-brand"><strong id="episode-title"></strong><small id="episode-subtitle"></small></div><div class="episode-bar-actions"><button id="episode-reflect">Reflexión</button><button id="close-episode">← Volver al portafolio</button></div></div>
+<div id="episode-loading">Preparando la experiencia…</div><iframe id="episode-frame" title="Experiencia jugable" allow="autoplay; fullscreen" hidden></iframe></dialog>
+<dialog class="dialog" id="reflection-dialog" aria-label="Reflexión CAS"><div class="reflection-bar"><span>PORTAFOLIO FORMAL · CAS</span><button class="dialog-close" id="close-reflection">Cerrar ×</button></div><div class="reflection-contents" id="reflection-contents"></div></dialog>
+<script>window.PORTFOLIO_DATA={
+  "games": [
+    {
+      "id": "salsa",
+      "n": "01",
+      "month": "Diciembre",
+      "date": "Diciembre 2026",
+      "area": "Servicio / Actividad",
+      "title": "Antes del telón",
+      "subject": "Salsa Show",
+      "tone": "#f1bb78",
+      "scene": "Escenario · Último ensayo",
+      "desc": "Coordina el ritmo, los hilos conductores y las entradas. Si algo sale mal, improvisa sin perder la historia.",
+      "end": "El espectáculo sigue.",
+      "lesson": "La confianza no significa que todo salga perfecto. Un grupo que se escucha puede improvisar, recuperar el ritmo y hacer disfrutar al público.",
+      "kind": "Ritmo y coordinación",
+      "source": "Basado en lo que contaste sobre los ensayos y tu rol. La presentación es una recreación, no un registro de cómo salió el show."
+    },
+    {
+      "id": "button",
+      "n": "02",
+      "month": "Diciembre",
+      "date": "Diciembre 2026",
+      "area": "Creatividad",
+      "title": "El último segundo",
+      "subject": "Botón y cinco mentirosos",
+      "tone": "#f18f79",
+      "scene": "Prototipo · Sala de pruebas",
+      "desc": "Un botón, seis jugadores y una sola oportunidad. Descubre cómo una regla simple se convierte en un desafío de programación.",
+      "end": "La primera partida.",
+      "lesson": "Convertir una idea en reglas que funcionan requiere pruebas, paciencia y escuchar cómo reaccionan los jugadores.",
+      "kind": "Arcade de supervivencia",
+      "source": "Prototipo independiente contra cinco personajes simulados. No es el juego multijugador final."
+    },
+    {
+      "id": "atom",
+      "n": "03",
+      "month": "Diciembre",
+      "date": "Diciembre 2026",
+      "area": "Creatividad / Actividad",
+      "title": "Proyecto de acero",
+      "subject": "Planeación del disfraz de Atom",
+      "tone": "#98c7dc",
+      "scene": "Taller · Concepto inicial",
+      "desc": "Diseña una propuesta modular inspirada en tu idea de disfraz: ajusta proporciones, prueba la movilidad y define cómo exhibirlo.",
+      "end": "El primer plano.",
+      "lesson": "Una idea ambiciosa se vuelve manejable al dividirla en piezas, hacer prototipos y revisar las decisiones antes de construir.",
+      "kind": "Diseño y montaje",
+      "source": "Concepto de un traje robot original, no una réplica exacta del personaje ni una afirmación de que el disfraz está construido."
+    },
+    {
+      "id": "crisis",
+      "n": "04",
+      "month": "Noviembre",
+      "date": "Noviembre 2026",
+      "area": "Creatividad",
+      "title": "La sala en silencio",
+      "subject": "Equipo de Crisis del Modelo ONU",
+      "tone": "#e9ca90",
+      "scene": "PEMUN · Centro de crisis",
+      "desc": "Una comisión se estanca. Investiga su tema, prepara un giro comprensible y devuelve el debate a los delegados.",
+      "end": "El debate vuelve a vivir.",
+      "lesson": "Preparar una crisis no es imponer el resultado. Es dar al grupo una situación clara, fuentes de información y una decisión que puede debatir.",
+      "kind": "Simulación táctica",
+      "source": "Comisiones, personajes y escenarios ilustrativos; no corresponden a intervenciones reales ya realizadas."
+    },
+    {
+      "id": "orbita",
+      "n": "05",
+      "month": "Diciembre",
+      "date": "Diciembre 2026",
+      "area": "Creatividad",
+      "title": "Órbita Cero",
+      "subject": "Desarrollo de Órbita Cero",
+      "tone": "#93b3f8",
+      "scene": "Laboratorio orbital · Prueba de vuelo",
+      "desc": "Controla el cono en tres carriles, esquiva obstáculos, recoge diamantes y consigue escudos para poner a prueba un videojuego propio.",
+      "end": "Misión cumplida.",
+      "lesson": "Crear un juego implica imaginar sus reglas, diseñar una experiencia divertida y comprobar que cada mecánica funcione mediante pruebas y correcciones.",
+      "kind": "Arcade espacial de tres carriles",
+      "source": "Adaptación breve y jugable basada en las mecánicas del videojuego original Órbita Cero."
+    },
+    {
+      "id": "theatre",
+      "n": "06",
+      "month": "Noviembre",
+      "date": "Noviembre 2026",
+      "area": "Creatividad",
+      "title": "El silencio también habla",
+      "subject": "Narración teatral de suspenso",
+      "tone": "#c4acc9",
+      "scene": "Teatro · Ensayo de luces",
+      "desc": "Controla las pausas, la luz, el sonido y las entradas de una escena de misterio. Coordina al elenco antes de que se abra el telón.",
+      "end": "La tensión se sostiene.",
+      "lesson": "Aprender a contar una historia de suspenso fue un reto distinto de hacer reír. El silencio, la escucha y el ritmo son parte del trabajo en equipo.",
+      "kind": "Dirección escénica",
+      "source": "Una escena de misterio inventada para representar el ensayo; no es el guion de tu obra."
+    },
+    {
+      "id": "cottolengo",
+      "n": "08",
+      "month": "Octubre",
+      "date": "Octubre 2026 · reflexión 02/11",
+      "area": "Servicio",
+      "title": "Un rato contigo",
+      "subject": "Visita a Cottolengo",
+      "tone": "#d6c79c",
+      "scene": "Fundación · Espacio de encuentro",
+      "desc": "Escucha una historia y responde de manera respetuosa. Al final, prepara una forma concreta de continuar acompañando a la fundación.",
+      "end": "Escuchar es empezar.",
+      "lesson": "El servicio comienza con atención y respeto. Dar continuidad a lo aprendido implica preguntar qué necesita la fundación, sin asumirlo.",
+      "kind": "Conversación interactiva",
+      "source": "Personaje y diálogo ficticios. No representa testimonios de residentes reales."
+    },
+    {
+      "id": "universities",
+      "n": "09",
+      "month": "Octubre",
+      "date": "Octubre 2026",
+      "area": "Creatividad",
+      "title": "Más allá del mapa",
+      "subject": "Visitas a universidades en España",
+      "tone": "#8bbcb9",
+      "scene": "Campus · Jornada de orientación",
+      "desc": "Compara alternativas, elige tres visitas y participa en entrevistas. Descubre qué te importa de estudiar en el extranjero.",
+      "end": "Hay más de un camino.",
+      "lesson": "Conocer universidades en persona amplió tus posibilidades y mostró que puedes expresar lo que sabes sin compararte con quienes llevan más tiempo estudiando.",
+      "kind": "Exploración y decisiones",
+      "source": "Los campus y programas son ficticios y solo ilustran la comparación; no se atribuyen a universidades específicas."
+    },
+    {
+      "id": "robot",
+      "n": "+",
+      "month": "Adicionales",
+      "date": "Proyecto CAS · En preparación",
+      "area": "Creatividad",
+      "title": "Fuera del círculo",
+      "subject": "Robot de sumo",
+      "tone": "#a5d891",
+      "scene": "Laboratorio · Pista de pruebas",
+      "desc": "Ensaya sensores, ajusta prioridades y pon un prototipo a prueba en la arena de sumo. Con Jose Miguel Gonzales.",
+      "end": "La próxima iteración.",
+      "lesson": "Un robot funciona cuando estructura, sensores y código se coordinan. Cada prueba aporta datos para cambiar el diseño junto al compañero.",
+      "kind": "Simulación robótica",
+      "source": "Basado en la fase de investigación del proyecto CAS. La competencia y los resultados del simulador no son resultados reales."
+    },
+    {
+      "id": "fountain",
+      "n": "+",
+      "month": "Adicionales",
+      "date": "Septiembre 2026 · Planificación",
+      "area": "Actividad",
+      "title": "El camino del agua",
+      "subject": "Fuente de agua",
+      "tone": "#82c9d7",
+      "scene": "Patio · Diseño de la fuente",
+      "desc": "Organiza el trazado de una fuente, conecta el circuito y comprueba que el agua regrese al depósito sin fugas.",
+      "end": "Un circuito que fluye.",
+      "lesson": "Antes de construir conviene pensar en las dimensiones, los materiales y el recorrido del agua. Un diseño puede revisarse y ajustarse antes de ejecutar la obra.",
+      "kind": "Rompecabezas de tuberías",
+      "source": "Basado en la planificación que describiste; el circuito jugable es un esquema conceptual, no un plano de instalación."
+    }
+  ],
+  "refs": {
+    "button": {
+      "title": "Botón y cinco mentirosos – Inicio del desarrollo",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "Alrededor del 2 de diciembre empecé a darle forma a Botón y cinco mentirosos. Imaginé a seis jugadores con objetivos secretos frente a un botón que solo se puede pulsar una vez. Pensé en los roles y abrí el proyecto en Unity. En mi cabeza podía ver la partida completa, pero al programarla me di cuenta de lo difícil que es lograr que los personajes y el botón reaccionen justo como me los imaginé."
+        ],
+        [
+          "Sentimientos",
+          "Me divierto mucho programando, incluso cuando tengo que armarme de paciencia para resolver un error. Me emociona imaginar que alguien juegue una partida y llame a sus amigos para jugar otra. Me gustaría generar ingresos, pero lo que más quiero es que gente de todo el mundo se divierta con algo que yo creé. Creo que puede hacerse viral y mi mayor sueño es verlo en PlayStation."
+        ],
+        [
+          "Generar ideas",
+          "La próxima vez empezaría con una prueba pequeña. Pondría a los seis jugadores en una sala con el botón y probaría los roles antes de añadir mapas o modificadores. Me interesa ver si los jugadores empiezan a desconfiar unos de otros y se divierten con esa sola regla. Eso me ayudaría a decidir qué conservar y qué cambiar."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Qué haría que seis personas quisieran jugar otra partida después de descubrir los roles? ¿Cómo puedo saber si un error está en el código o en la regla que imaginé? ¿Qué tendría que aprender para publicar algún día mi juego en PlayStation?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[X] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[X] 3: Iniciar y planificar una experiencia de CAS.\n[X] 4: Mostrar compromiso y perseverancia.\n[ ] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[ ] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nIdentifiqué que se me facilita imaginar situaciones divertidas y que me cuesta traducirlas en acciones concretas dentro del juego. Empecé a trabajar en Unity para convertir las reglas en interacciones. Organicé el desarrollo por etapas, desde la sala de espera hasta las pruebas de partida. Cada vez que algo falla, tengo que revisar qué pasó y volver a intentarlo con paciencia."
+        ]
+      ],
+      "verified": true
+    },
+    "atom": {
+      "title": "Planeación del disfraz de Atom",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "Este diciembre empecé a planear un disfraz de Atom, el robot de Real Steel. Soy muy fan de este personaje y quiero que, después de usar el disfraz, pueda dejarlo armado en mi cuarto como decoración. Por ahora lo que más me ha costado es decidir por dónde empezar. Creo que el mayor reto será hacer el modelo 3D por la cantidad de detalles que tiene cada pieza."
+        ],
+        [
+          "Sentimientos",
+          "Me hace muy feliz imaginar que un día voy a entrar a mi cuarto y ver a Atom ahí, hecho por mí. Aunque todavía estoy indeciso sobre cómo construirlo, me entusiasma aprender a resolver problemas de diseño que me pueden servir si estudio Ingeniería de Sistemas. Mi expectativa es que, cuando me vean con el disfraz, todos se queden boquiabiertos."
+        ],
+        [
+          "Generar ideas",
+          "En vez de intentar decidir todo de una vez, empezaría por una sola pieza, como el casco. Haría un boceto y probaría primero la forma general en 3D. Así podría revisar las proporciones antes de dedicarle tiempo a los detalles. También dejaría para más adelante la decisión de añadirle alguna función interactiva."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Qué detalles hacen que se reconozca a Atom a primera vista? ¿Cómo podría adaptar sus proporciones a mi cuerpo para poder moverme con el disfraz? ¿Cómo haría para que se mantuviera de pie en mi cuarto cuando me lo quite?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[ ] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[X] 3: Iniciar y planificar una experiencia de CAS.\n[ ] 4: Mostrar compromiso y perseverancia.\n[ ] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[ ] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nMe resulta fácil imaginar el resultado final, pero me cuesta elegir el primer paso. Reconocí que necesito mejorar mi capacidad para tomar decisiones y dividir un proyecto grande en tareas pequeñas. Empecé a planear el disfraz pensando en sus dos usos, llevarlo puesto y exhibirlo en mi cuarto. Eso me ayudó a identificar qué debo resolver antes de moldearlo, como las proporciones y el soporte de las piezas."
+        ]
+      ],
+      "verified": true
+    },
+    "crisis": {
+      "title": "Modelo ONU – Preparación de crisis",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "En septiembre empecé a preparar las crisis del Modelo ONU del colegio. Soy uno de los seis integrantes del equipo de Crisis. Cuando un debate se estanca, mi papel es introducir una situación que les dé a los delegados algo nuevo que discutir. Lo más difícil fue inventar una crisis entretenida y fácil de entender para cada comisión. Para avanzar, dependía de que los presidentes me enviaran sus temas."
+        ],
+        [
+          "Sentimientos",
+          "Terminé agotado, pero feliz. Era la primera vez que conseguía un papel que llevaba tiempo queriendo asumir. Me frustraba tener ideas y tener que esperar la información para saber si encajaban. Ahora que terminé la preparación, estoy tranquilo y confío en mis temas. Quiero que todos recuerden mi nombre y digan que fui el mejor integrante de Crisis que ha tenido el Filadelfia."
+        ],
+        [
+          "Generar ideas",
+          "La próxima vez acordaría con los presidentes una fecha para recibir los temas y les preguntaría qué puntos podrían estancar el debate. También probaría cada crisis con alguien ajeno a la comisión. Si después de escucharla puede decirme qué decisión tendría que tomar como delegado, sabré que se entiende."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Cómo puedo distinguir entre una comisión que necesita tiempo para pensar y una que necesita una crisis? ¿Qué podría incluir en la situación para que también quieran intervenir los delegados que casi no han hablado?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[X] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[X] 3: Iniciar y planificar una experiencia de CAS.\n[ ] 4: Mostrar compromiso y perseverancia.\n[X] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[ ] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nMe di cuenta de que se me facilita imaginar situaciones, pero necesito organizar mejor cómo recojo la información. Al asumir este papel por primera vez, aprendí a pensar como delegado y a preguntarme qué podría debatir con los datos que recibo. Planifiqué las intervenciones según los temas de cada comisión y trabajé con la información que me compartieron sus presidentes para adaptar cada crisis."
+        ]
+      ],
+      "verified": true
+    },
+    "theatre": {
+      "title": "Teatro – Narración de suspenso y misterio",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "Desde octubre ensayo como narrador de una obra de teatro. Me toca contar lo que sucede y mantener al público pendiente de lo que va a pasar. En noviembre, lo que más nos ha costado es ensayar una escena de principio a fin. Algunos compañeros se distraen y tenemos que parar varias veces. Cuando retomamos, me cuesta recuperar la tensión que estaba tratando de crear con la narración."
+        ],
+        [
+          "Sentimientos",
+          "Me he sentido bastante bien en los ensayos. Como todavía faltan unos seis meses para la presentación, estoy relajado y siento que tengo tiempo para probar distintas maneras de narrar. Casi siempre interpreto personajes cómicos. Esta vez quiero que, cuando me quede en silencio, el público se pregunte qué va a pasar en vez de esperar que remate con un chiste."
+        ],
+        [
+          "Generar ideas",
+          "En el próximo ensayo propondría hacer una escena corta de principio a fin y dejar las correcciones para el final. También grabaría una frase de dos maneras, de corrido y con una pausa antes de revelar una pista. Les preguntaría a mis compañeros cuál les da más ganas de saber qué sigue."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Cómo puedo saber si una pausa genera intriga o si dura tanto que el público pierde el interés? ¿Cómo podemos involucrar a los compañeros que se distraen mientras esperan su turno para hablar?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[X] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[ ] 3: Iniciar y planificar una experiencia de CAS.\n[X] 4: Mostrar compromiso y perseverancia.\n[X] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[ ] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nReconocí que me siento cómodo haciendo comedia y que todavía me cuesta mantener un tono de misterio. Al narrar, estoy aprendiendo a usar el ritmo de mi voz para crear tensión. He seguido ensayando desde octubre a pesar de las interrupciones. Trabajar con el grupo me hizo ver que mi narración depende de que nos escuchemos y sepamos cuándo intervenir."
+        ]
+      ],
+      "verified": true
+    },
+    "cottolengo": {
+      "title": "Salida Pedagógica Cottolengo",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "Fuimos a la fundación del Cotolengo, una residencia para personas mayores a las que acogen y cuidan. La actividad empezó recorriendo las instalaciones para conocer algunas de sus dificultades. Después hablé con uno de los residentes de la fundación. Me generó un fuerte impacto escuchar relatos con vidas duras y de soledad. Lo más importante fue poder escucharle y conocer una realidad diferente a la mía; lo más complejo fue entender las situaciones que habían vivido. El recorrido también me permitió ver lo grande que es la fundación y poder comprender la labor que hacen. La conversación fue el momento que más me hizo reflexionar, porque detrás de cada residente hay una historia que debe ser escuchada con respeto."
+        ],
+        [
+          "Sentimientos",
+          "Al conocer las dificultades que habían vivido algunos residentes, sentí tristeza y preocupación. También noté que nuestras vivencias y conocimientos eran diferentes, lo que a veces hacía más difícil saber cómo iniciar una conversación. Escucharlos me permitió acercarme a su realidad y comprender mejor cómo se sentían. Me costó pensar que algunas personas pasan esta etapa de su vida sin la compañía que desearían tener. A la vez, sentí que podía aprender de sus experiencias y que prestarles atención era una forma sencilla de compartir con ellos y mostrar interés por sus historias."
+        ],
+        [
+          "Generar ideas",
+          "Quisiera regresar para llevar las ayudas que la fundación necesite y comprometerme más con la labor social. Primero preguntaría qué les hace falta y de qué manera puedo colaborar. La visita me llevó a reflexionar sobre mi futuro y cómo me preocupa llegar a la vejez sintiéndome solo. Por eso quiero esforzarme por construir mi vida y cuidar mis relaciones. También entendí la importancia de acompañar a las personas que viven esa soledad. Para la próxima visita intentaría dedicar más tiempo a conversar y escuchar, además del recorrido. Quisiera que mi participación fuera más útil y que la preocupación que sentí se convirtiera en una ayuda concreta."
+        ],
+        [
+          "Plantear preguntas",
+          "¿De qué manera podemos ayudarlos mejor? ¿Cuáles son las necesidades de la fundación? ¿Cómo podemos continuar colaborando después de nuestra visita? ¿Cómo podemos hacer que las personas que residen allí se sientan acompañadas y escuchadas? También me pregunto qué actividades les gusta hacer y cómo podríamos compartir un momento agradable con ellos. Me gustaría saber qué podemos aprender de sus historias y qué podemos hacer para mantener la motivación de ayudarlos una vez terminada esta experiencia."
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[ ] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[ ] 3: Iniciar y planificar una experiencia de CAS.\n[ ] 4: Mostrar compromiso y perseverancia.\n[ ] 5: Habilidades de trabajo en equipo y colaboración.\n[X] 6: Compromiso con cuestiones de importancia global.\n[X] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nIdentifico los resultados 1, 6 y 7. Reconocí mi disposición para escuchar y mi necesidad de participar con más iniciativa. Conocí de cerca la soledad y las dificultades que viven algunos adultos mayores, una situación que merece atención social. También reflexioné sobre la importancia de escuchar con respeto, sin juzgar ni asumir que todos han tenido las mismas experiencias. Pienso que he avanzado en empatía, pero tengo que transformar esa preocupación en acciones. Como área de mejora, puedo involucrarme más y buscar formas de colaborar según las necesidades de la fundación. Esta experiencia me enseñó que escuchar es un primer paso y que también debo pensar cómo dar continuidad a lo aprendido."
+        ]
+      ],
+      "verified": true
+    },
+    "universities": {
+      "title": "Visitas a universidades en España",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "En octubre viajé a España para conocer universidades por primera vez. Quiero estudiar en el extranjero cuando me gradúe del colegio, así que investigué varias opciones. Lo más difícil fue escoger cuáles visitar porque solo podía ir a tres. En cada una tuve una entrevista y, aunque iba nervioso, pude responder casi todas las preguntas sin problema. Conocer las universidades en persona me ayudó a imaginar cómo sería mi vida estudiando fuera de Colombia."
+        ],
+        [
+          "Sentimientos",
+          "Me hizo mucha ilusión conocer las universidades, pero en las entrevistas me puse muy nervioso. Siento que para mi edad he avanzado bastante en programación y, aun así, al compararme con las personas que estaban ahí, sentí que no sabía nada. Me sorprendió lo fácil que me resultó contestar las preguntas. Poco a poco me fui soltando."
+        ],
+        [
+          "Generar ideas",
+          "Antes del viaje, cuando pensaba en estudiar en el extranjero, casi siempre me imaginaba en Canadá. Ahora también me veo estudiando en España. Para elegir las próximas universidades que visite, quiero comparar los proyectos que hacen los estudiantes de mi carrera y preguntarles cómo es un día normal de clases."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Qué les habría gustado saber a los estudiantes antes de irse a vivir a otro país? ¿En cuál de estas universidades podría desarrollar mis propios videojuegos desde los primeros semestres? ¿Qué quiero aprender antes de llegar a la universidad?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[X] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[X] 3: Iniciar y planificar una experiencia de CAS.\n[ ] 4: Mostrar compromiso y perseverancia.\n[ ] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[ ] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nMe di cuenta de que puedo responder preguntas incluso cuando me siento intimidado. Quiero aprender a valorar lo que ya sé sin compararme tanto con quienes llevan más tiempo estudiando. En mis primeras entrevistas universitarias practiqué cómo expresarme con más confianza frente a personas que acababa de conocer. Investigué varias universidades y elegí las tres que visitaría aprovechando el tiempo que tenía en España."
+        ]
+      ],
+      "verified": true
+    },
+    "salsa": {
+      "title": "Salsa Show – Preparación de la presentación",
+      "verified": false,
+      "sections": [
+        [
+          "Qué ha pasado",
+          "Desde abril planeo el Salsa Show con un grupo de cinco personas y el profesor. Mi papel consiste en crear hilos conductores para que la presentación cuente una historia y no sea únicamente baile. Lo más difícil ha sido coordinarnos e improvisar cuando alguien comete un error."
+        ],
+        [
+          "Sentimientos",
+          "Durante los ensayos he sentido emoción, diversión y algo de estrés. Haber participado antes me ayuda a estar tranquilo, pero a pocos días de la presentación vuelvo a sentir nervios. Mi expectativa es lograr que la gente de las gradas se divierta."
+        ],
+        [
+          "Generar ideas",
+          "Podemos ensayar transiciones e improvisaciones y acordar señales para ayudarnos cuando alguien se equivoca."
+        ],
+        [
+          "Preguntas",
+          "¿Cómo podemos reaccionar juntos a un error sin perder la continuidad de la historia? ¿Qué recurso permite hacer reír al público sin interrumpir el baile?"
+        ],
+        [
+          "Aprendizaje",
+          "Trabajo en equipo, perseverancia, expresión y preparación de una experiencia."
+        ]
+      ]
+    },
+    "robot": {
+      "title": "Robot de sumo · Proyecto CAS",
+      "verified": false,
+      "sections": [
+        [
+          "Investigación",
+          "Juan Manuel Escobar Manrique y Jose Miguel Gonzales se inscribieron por medio del colegio para la competencia de sumo de robots de la Universidad Autónoma de Occidente. El reto consiste en localizar al oponente, empujarlo y mantenerse dentro de la pista."
+        ],
+        [
+          "Objetivo",
+          "Diseñar, construir y programar un prototipo. Evaluar la detección del borde, del oponente y el empuje mediante al menos tres intentos por tipo de prueba antes y después de los ajustes."
+        ],
+        [
+          "Plan de trabajo",
+          "Revisar reglamento y diseño; verificar el movimiento y reacción al borde; incorporar la detección del oponente; registrar y comparar pruebas."
+        ],
+        [
+          "Relación con habilidades",
+          "Juan Manuel aporta su experiencia en programación. Ambos revisarán decisiones, participarán en las pruebas y compararán los resultados. El aporte técnico específico de Jose Miguel se definirá de común acuerdo."
+        ],
+        [
+          "Estado",
+          "Inscrito / en preparación. La foto corresponde al prototipo; los resultados de este minijuego son simulados."
+        ]
+      ]
+    },
+    "fountain": {
+      "title": "Fuente de agua – Diseño y materiales",
+      "verified": false,
+      "sections": [
+        [
+          "Qué ha pasado",
+          "El proyecto de la fuente se encontraba en fase de planificación. Definí un espacio de aproximadamente 85 × 110 × 30 cm y consideré utilizar cemento para la base. También era necesario pensar en el recorrido del agua y los materiales."
+        ],
+        [
+          "Decisiones",
+          "Antes de la construcción es importante revisar las dimensiones, la base, la circulación y el mantenimiento. La idea del juego permite experimentar con un esquema sin afirmar que la instalación ya se realizó."
+        ],
+        [
+          "Preguntas",
+          "¿Cómo se puede distribuir el agua dentro del espacio? ¿Cómo verificar que el diseño permita el mantenimiento y evitar pérdidas?"
+        ],
+        [
+          "Estado",
+          "Planificación. La siguiente etapa dependerá de las pruebas y decisiones del diseño."
+        ]
+      ]
+    },
+    "football": {
+      "title": "Fútbol con los guardas de tránsito de Cali",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "En septiembre jugué con el equipo de los guardas de tránsito de la Secretaría de Movilidad de Cali. Mi papá trabaja allí y por él me invitaron a apoyar al equipo. Yo iba con ganas de jugar y divertirme un rato. Lo más difícil fue ganar porque nos costaba coordinar los pases, las carreras y las rotaciones. Por momentos sentí que me tocaba resolver las jugadas solo. Aun así, logramos ganar algunos partidos."
+        ],
+        [
+          "Sentimientos",
+          "El fútbol es mi deporte favorito, así que me hizo muy feliz que me invitaran. Aunque hubo momentos en los que me tocó esforzarme mucho para sacar adelante una jugada, me divertí bastante. Al terminar me sentí tan bien que me di cuenta de la falta que me hacía volver a jugar."
+        ],
+        [
+          "Generar ideas",
+          "Si volviera a jugar con ellos, antes de empezar hablaría con mis compañeros para acordar quién cubre cada posición cuando alguien sube al ataque. También intentaría pedir el balón con más anticipación. Me gustaría volver a jugar con frecuencia, aunque sea en partidos amistosos como estos."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Cómo puedo avisarle a un compañero hacia dónde voy a correr antes de que me haga el pase? ¿En qué momentos me conviene soltar el balón en vez de intentar resolver la jugada solo? ¿Qué espacio de mi semana podría dedicarle al fútbol?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[X] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[ ] 3: Iniciar y planificar una experiencia de CAS.\n[ ] 4: Mostrar compromiso y perseverancia.\n[X] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[ ] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nReconocí que tengo iniciativa para resolver jugadas y que puedo mejorar la forma en que comunico mis movimientos. El reto de jugar con este equipo me hizo prestar más atención al momento de correr y de dar un pase. Siento que trabajamos bien juntos, aunque a veces el pase iba hacia un lado y el compañero corría hacia otro. Aprendí que podemos tener ganas de ayudarnos y aun así necesitar práctica para entendernos en la cancha."
+        ]
+      ],
+      "verified": true
+    },
+    "felipe": {
+      "title": "Servicio: recaudación de fondos para Felipe",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "En septiembre fuimos a apoyar a Felipe, un emprendedor cuyo bar sufrió daños durante el terremoto. Cuando llegamos, él ya estaba recaudando fondos para reparar el local. Mi participación consistió en acompañarlo y ayudarle a reunir dinero para las reparaciones. La verdad, no tuve ninguna dificultad. Lo que más recuerdo es lo sencillo que fue sumarme a lo que Felipe ya estaba haciendo por su negocio."
+        ],
+        [
+          "Sentimientos",
+          "Me sentí muy orgulloso de haber podido ayudar a Felipe. Ahora que ha pasado un tiempo desde el terremoto, sigo pensando que hicimos bien en ir. Sabíamos lo que le había pasado y teníamos la oportunidad de darle una mano. Para mí era lo que teníamos que hacer."
+        ],
+        [
+          "Generar ideas",
+          "Para mí fue fácil dedicar un rato a ayudar, pero para Felipe reparar el bar era un problema que seguía ahí cuando nosotros nos fuimos. Si volviera a participar en una recaudación, me gustaría preguntar unos días después cómo va todo y si hace falta que volvamos."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Habrá logrado Felipe reunir lo que necesitaba para reparar el bar? ¿Qué otras dificultades tuvo que afrontar después del terremoto? ¿Cómo podríamos seguir apoyándolo si todavía necesita ayuda?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[ ] 1: Identificar puntos fuertes y áreas de mejora.\n[ ] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[ ] 3: Iniciar y planificar una experiencia de CAS.\n[ ] 4: Mostrar compromiso y perseverancia.\n[X] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[X] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nMe sumé a la iniciativa de Felipe y colaboré con los demás para recaudar fondos destinados a reparar su bar (5). Al pensar en por qué decidí ir, me di cuenta de que para mí era una cuestión de solidaridad. Felipe ya había identificado qué necesitaba y yo podía dedicar parte de mi tiempo a ayudarlo (7)."
+        ]
+      ],
+      "verified": true
+    },
+    "talk": {
+      "title": "Charla con un equipo de desarrollo de IA",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "En septiembre participé en una charla con el equipo de desarrollo de inteligencia artificial de una empresa española. Hablamos de cómo ha evolucionado la IA y de por qué a veces hace cosas que sus creadores no habían previsto. Aunque entendí la mayor parte de la conversación, me costó seguir algunas explicaciones por los términos técnicos que usaban. En ese momento estaba desarrollando la IA para el Modelo ONU del colegio y el equipo me ayudó a resolver uno de los problemas más grandes que tenía con ella."
+        ],
+        [
+          "Sentimientos",
+          "Me emocionó poder hablar con personas que se dedican a algo que a mí me encanta. Llegué con mucha curiosidad y varias dudas que pude aclarar. Lo que más alegría me dio fue salir de la charla con una solución para mi propia IA. Era justo lo que necesitaba en ese momento."
+        ],
+        [
+          "Generar ideas",
+          "La próxima vez que alguien me explique algo con un término que no conozco, le pediría un ejemplo aplicado a mi código. También quiero guardar las soluciones que encuentre y explicar con mis propias palabras por qué funcionan. Así podría volver a ellas cuando me encuentre con un problema parecido en otro proyecto."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Cómo prueban los desarrolladores una IA para descubrir comportamientos que no esperaban? ¿Qué pasaría si mi IA le diera a un delegado una respuesta equivocada sobre el reglamento? ¿Cómo podría detectar ese error antes de que afecte el debate?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[X] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[ ] 3: Iniciar y planificar una experiencia de CAS.\n[ ] 4: Mostrar compromiso y perseverancia.\n[ ] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[X] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nLo que ya sabía de programación me permitió seguir casi toda la charla y reconocer que todavía necesito ampliar mi vocabulario técnico (1). Aprendí a relacionar las explicaciones del equipo con un problema concreto de mi proyecto (2). Pensar en las respuestas inesperadas de una IA me hizo preguntarme qué responsabilidad tengo como programador frente a los delegados que van a confiar en la información que reciban (7)."
+        ]
+      ],
+      "verified": true
+    },
+    "pemun": {
+      "title": "IA para el Modelo ONU del Filadelfia",
+      "sections": [
+        [
+          "Qué ha pasado",
+          "En mayo empecé a desarrollar por mi cuenta una IA para que los delegados pudieran resolver sus dudas sobre el Modelo ONU del Filadelfia. Ya había creado videojuegos y trabajado en páginas web, pero era mi primera vez con una IA. Cuando logré que respondiera en mi computador, todavía me quedaba el reto más difícil. Tenía que lograr que los delegados pudieran usarla desde sus propios dispositivos. Finalmente conseguí publicarla en una página web y sigue en uso."
+        ],
+        [
+          "Sentimientos",
+          "El día que publiqué la IA me sentí muy feliz y orgulloso. Hasta me sentí un experto por un momento al pensar que en mayo nunca había hecho algo así y que ahora los delegados podían usar lo que yo había creado. Fueron meses de trabajo, pero nunca me aburrí. Programar es de las cosas que más disfruto y este proyecto me dio confianza para intentar algo fuera de los videojuegos."
+        ],
+        [
+          "Generar ideas",
+          "Quiero que la IA siga en la ONU del colegio durante años, como ha pasado con PMUN Views. Si volviera a empezar, documentaría desde el primer día cómo funciona y cómo publicarla. Así podría entregarle el proyecto a otro estudiante para que lo cambie a su gusto y, con el paso de las generaciones, se siga reconociendo que yo creé la primera versión."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Qué dudas de los delegados todavía se quedan sin respuesta? ¿Cómo podría comprobar que la información de la IA sigue siendo correcta cuando cambien las reglas del modelo? ¿Qué necesitaría saber el próximo estudiante para poder modificarla por su cuenta?"
+        ],
+        [
+          "Autoevaluación",
+          "Selección:\n[X] 1: Identificar puntos fuertes y áreas de mejora.\n[X] 2: Afrontar desafíos y desarrollar nuevas habilidades.\n[X] 3: Iniciar y planificar una experiencia de CAS.\n[X] 4: Mostrar compromiso y perseverancia.\n[ ] 5: Habilidades de trabajo en equipo y colaboración.\n[ ] 6: Compromiso con cuestiones de importancia global.\n[ ] 7: Reconocer y considerar la ética en las acciones.\nDescripción:\nReconocí que mi experiencia programando videojuegos me daba una base para aprender por mi cuenta y que necesitaba mejorar en la publicación de aplicaciones web. Aprendí a llevar mi primera IA del computador a una página accesible para los delegados. Organicé el proyecto en dos etapas, primero hacer que respondiera y luego ponerla al alcance de los demás. Seguí trabajando desde mayo hasta superar las dificultades de publicación."
+        ]
+      ],
+      "verified": true
+    },
+    "orbita": {
+      "title": "Órbita Cero – Creación de un videojuego",
+      "verified": false,
+      "sections": [
+        [
+          "Qué ha pasado",
+          "A comienzos de diciembre desarrollé Órbita Cero, un juego arcade en el que un personaje avanza por tres carriles, recoge diamantes y evita obstáculos. Incorporé modalidades de juego, poderes, ajustes de dificultad y una tienda de personalización. Este proyecto me permitió pasar de imaginar cómo quería que funcionara un videojuego a tomar decisiones de diseño, programación y presentación."
+        ],
+        [
+          "Sentimientos",
+          "La programación y los videojuegos son dos de mis grandes intereses. Crear un proyecto propio me permitió disfrutar del proceso y plantearme retos diferentes de los que encuentro al jugar. También representa un desafío convertir una idea en mecánicas que funcionen y conseguir que la experiencia pueda entretener a otras personas."
+        ],
+        [
+          "Generar ideas",
+          "Me gustaría seguir revisando cómo se equilibran los obstáculos, los diamantes y los poderes para lograr que el juego sea entretenido sin volverse injusto. La posibilidad de cambiar aspectos del personaje, los mapas y los elementos de la partida también ofrece alternativas para que diferentes personas disfruten del juego."
+        ],
+        [
+          "Plantear preguntas",
+          "¿Cómo puedo hacer que las partidas sean divertidas y que los jugadores quieran volver a jugar? ¿Qué ajustes mejorarían el equilibrio del juego? ¿Cómo puedo publicar mis propios juegos para que lleguen a un público más amplio?"
+        ],
+        [
+          "Autoevaluación",
+          "Identifico como aprendizajes de esta experiencia la aplicación de conocimientos de programación, el desarrollo de ideas originales, la solución de problemas y la planificación de un producto interactivo. Quiero seguir mejorando mis habilidades para desarrollar videojuegos y convertirlos en proyectos que puedan llegar a otras personas."
+        ]
+      ]
+    }
+  }
+}</script>
+<script>
+const PORTFOLIO_DATA=window.PORTFOLIO_DATA;
+const gameMap=Object.fromEntries(PORTFOLIO_DATA.games.map(g=>[g.id,{...g,pack:'new'}]));
+Object.assign(gameMap,{
+ football:{id:'football',n:'10',month:'Septiembre',area:'Actividad',title:'La última jugada',subject:'Fútbol con los guardas de tránsito',kind:'Partido cinematográfico y rueda de prensa',tone:'#b8d2a0',pack:'football',date:'Septiembre 2026'},
+ felipe:{id:'felipe',n:'11',month:'Septiembre',area:'Servicio',title:'Una segunda oportunidad',subject:'Recaudación de fondos para Felipe',kind:'Simulación de servicio',tone:'#e6b682',pack:'felipe',date:'Septiembre 2026'},
+ talk:{id:'talk',n:'12',month:'Septiembre',area:'Creatividad',title:'Más allá del código',subject:'Charla con desarrolladores de IA',kind:'Conversación con especialistas',tone:'#a1c5dc',pack:'talk',date:'Septiembre 2026'},
+ pemun:{id:'pemun',n:'07',month:'Octubre',area:'Creatividad / Servicio',title:'De local a global',subject:'IA para el Modelo ONU',kind:'Simulador de desarrollo y publicación',tone:'#b0d5aa',pack:'pemun',date:'Octubre 2026'}
+});
+const route=[
+ {name:'Septiembre',subtitle:'Actividad, servicio y aprendizaje',games:['football','felipe','talk','fountain']},
+ {name:'Octubre',subtitle:'Descubrimiento y tecnología',games:['pemun','cottolengo','universities']},
+ {name:'Noviembre',subtitle:'Comunicación y creatividad',games:['crisis','theatre']},
+ {name:'Diciembre',subtitle:'Expresión y creación',games:['salsa','button','atom','orbita']},
+ {name:'Proyecto',subtitle:'Fase de investigación CAS',games:['robot']}
+];
+const docs={
+ football:'1BQ1W-upvhOrSX_qZm1rWXrCr6ghGzguY',felipe:'1pmiHHoRAHQQaCFfMWYi0jsKl-0rHKHST',talk:'1OyMlOk3_VnOw0B42HFwpwZN1gjBlfSc4',pemun:'1WMfz_z4a78rIvvPuZQ8kz2igrtxhY_RL',cottolengo:'1TH4-Wano0kqnedIMjN3UmxOJHHT_4F4-',universities:'1LC4GmkOtAoAWthiDCqZOh9VFprOU65Yz',crisis:'1sWrIYPCwkZcIdrTLcylwn96qff0Wdp-1',theatre:'1M-22HUH9RSNmiPateaTj0cT52JunVtf_',button:'1lRA29-SI67g6TqfDcUkZB3rtFNDOFNZU',atom:'1-0k9RtLLcYnGPbzaVC82S3yZFS9iUzFR',robot:'1lXZa8G68Sfk2bkLHX77PxqZHhjQ3TKOF'
+};
+const el=(tag,cls,txt)=>{let e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+const q=id=>document.getElementById(id);
+const stops=q('stops'),stage=q('stage'),formalMonths=q('months'),frame=q('episode-frame'),dialog=q('episode-dialog'),reflectionDialog=q('reflection-dialog'),progress=q('progress');
+let selected=0,explored=new Set(),completed=new Set(),active=null,ticket=0,lastFocus=null;
+try{explored=new Set(JSON.parse(localStorage.getItem('cas-route-opened')||'[]').filter(id=>gameMap[id]));completed=new Set(JSON.parse(localStorage.getItem('cas-route-completed')||'[]').filter(id=>gameMap[id]))}catch{}
+function save(){try{localStorage.setItem('cas-route-opened',JSON.stringify([...explored]));localStorage.setItem('cas-route-completed',JSON.stringify([...completed]))}catch{}}
+function docLink(id){let a=el('a','source-link','Documento original ↗');a.href='https://docs.google.com/document/d/'+id+'/edit';a.target='_blank';a.rel='noopener';return a}
+function button(label,cls,fn){let b=el('button',cls,label);b.type='button';b.onclick=fn;return b}
+function updateProgress(){progress.textContent=explored.size+' / 14 exploradas';for(let [i,s] of [...stops.children].entries())s.classList.toggle('visited',route[i].games.every(id=>explored.has(id)))}
+function chooseMonth(i){selected=Math.max(0,Math.min(route.length-1,i));let m=route[selected];q('rover').style.left=(10+selected*20)+'%';[...stops.children].forEach((s,k)=>s.setAttribute('aria-current',String(k===selected)));q('prev').disabled=selected===0;q('next').disabled=selected===route.length-1;stage.replaceChildren();let head=el('div','station-head');let t=el('div');t.append(el('h3','',m.name==='Proyecto'?'Proyecto CAS':m.name+' 2026'),el('p','',m.subtitle));head.append(t,el('span','station-counter',m.games.filter(id=>explored.has(id)).length+'/'+m.games.length+' exploradas'));stage.append(head);let grid=el('div','mission-grid');for(let id of m.games){let g=gameMap[id],card=el('article','mission-card');card.style.setProperty('--tone',g.tone);let tag=el('div','mission-tag',g.area);let top=el('div','mission-top');top.append(tag);if(completed.has(id))top.append(el('span','mission-done','✓ Completado'));else if(explored.has(id))top.append(el('span','mission-done','Visitada'));card.append(top,el('h4','',g.title),el('p','mission-subject',g.subject),el('p','mission-kind',g.kind));let actions=el('div','mission-actions');actions.append(button('Jugar →','mission-play',()=>launch(id)),button('Reflexión','mission-read',()=>readReflection(id)));card.append(actions);grid.append(card)}stage.append(grid);updateProgress()}
+for(let [i,m] of route.entries()){let stop=button('','stop',()=>chooseMonth(i));let dot=el('span','dot',i===4?'★':String(i+1));dot.setAttribute('aria-hidden','true');stop.append(dot,document.createTextNode(m.name));stops.append(stop)}
+q('prev').onclick=()=>chooseMonth(selected-1);q('next').onclick=()=>chooseMonth(selected+1);q('open').onclick=()=>launch(route[selected].games[0]);q('reset').onclick=()=>{explored.clear();completed.clear();save();chooseMonth(0)};
+q('recorrido').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();chooseMonth(selected+(e.key==='ArrowRight'?1:-1))}else if(e.code==='Space'&&!e.target.closest('button,a,summary')){e.preventDefault();launch(route[selected].games[0])}});
+function fillReflection(target,id){let r=PORTFOLIO_DATA.refs[id],g=gameMap[id];target.replaceChildren();target.append(el('div','formal-meta',g.date+' · '+g.area),el('h2','reflection-title',r.title));for(let [head,body] of r.sections){target.append(el('h3','',head),el('p','reflection-text',body))}target.append(el('p','reflection-foot',r.verified?'Texto recuperado de la reflexión original.':'Resumen construido con información compartida; formato original no verificado. No se presenta como una reflexión original.'));if(docs[id])target.append(docLink(docs[id]));window.appendCASEvidence?.(target,id)}
+function readReflection(id){lastFocus=document.activeElement;fillReflection(q('reflection-contents'),id);reflectionDialog.showModal();q('close-reflection').focus()}
+q('close-reflection').onclick=()=>reflectionDialog.close();reflectionDialog.addEventListener('close',()=>lastFocus?.focus());
+for(let m of route){let card=el('article','month');card.append(el('h3','',m.name==='Proyecto'?'Proyecto CAS':m.name));let ls=el('div','formal-list');for(let id of m.games){let g=gameMap[id],r=PORTFOLIO_DATA.refs[id],b=button('','formal-entry',()=>readReflection(id));b.append(el('span','',g.subject),el('small','',r.verified?'Leer reflexión →':'Leer resumen →'));ls.append(b)}card.append(ls);formalMonths.append(card)}
+const packageCache=new Map();
+async function unpack(pack){if(packageCache.has(pack))return packageCache.get(pack);let response=await fetch('game-'+encodeURIComponent(pack)+'.bin');if(!response.ok)throw Error('No se pudo descargar el juego ('+response.status+').');let bytes=new Uint8Array(await response.arrayBuffer());if(!('DecompressionStream'in window))throw Error('Este navegador no permite abrir la versión comprimida. Prueba Chrome, Edge o Firefox actualizados.');let stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));let s=await new Response(stream).text();packageCache.set(pack,s);return s}
+async function launch(id,original=false){let g=gameMap[id];if(!g)return;let n=++ticket;active=id;lastFocus=document.activeElement;q('episode-title').textContent=original?'Órbita Cero · Original':g.title;q('episode-subtitle').textContent=g.subject;frame.removeAttribute('srcdoc');frame.hidden=true;q('episode-loading').hidden=false;q('episode-loading').textContent='Preparando la experiencia…';dialog.showModal();document.body.classList.add('episode-open');q('close-episode').focus();try{let html=await unpack(original?'orbita-original':g.pack);if(n!==ticket||!dialog.open)return;if(g.pack==='new'&&!original){let setup='<scr'+'ipt>window.CAS_EMBEDDED=true;window.CAS_START='+JSON.stringify(id)+';</scr'+'ipt>';html=html.replace(/<head>/i,'<head>'+setup)}frame.title=g.title;frame.onload=()=>{if(n!==ticket||!dialog.open)return;q('episode-loading').hidden=true;frame.hidden=false};frame.srcdoc=html;explored.add(id);save();chooseMonth(selected)}catch(e){q('episode-loading').textContent='No se pudo iniciar la experiencia. '+e.message}}
+function closeEpisode(){ticket++;frame.onload=null;frame.removeAttribute('srcdoc');frame.src='about:blank';frame.hidden=true;active=null;document.body.classList.remove('episode-open');if(dialog.open)dialog.close();chooseMonth(selected);lastFocus?.focus()}
+q('close-episode').onclick=closeEpisode;dialog.addEventListener('cancel',e=>{e.preventDefault();closeEpisode()});q('episode-reflect').onclick=()=>{if(active){let id=active;closeEpisode();readReflection(id)}};
+window.addEventListener('message',e=>{if(e.source!==frame.contentWindow)return;if(e.data?.type==='cas-exit')closeEpisode();else if(e.data?.type==='cas-completed'&&gameMap[e.data.id]){completed.add(e.data.id);explored.add(e.data.id);save();updateProgress()}});
+chooseMonth(0);
+
+</script>
+<script>
+(()=>{
+ const entries=[
+ {year:2010,title:'El comienzo de mi historia',theme:'Familia · primeros intereses',text:'Nací el 18 de mayo de 2010 en Cali. Ese año se celebró la Copa del Mundo de fútbol y mis padres comenzaron a acercarme a este deporte. Mi papá tenía una Nintendo Wii, que fue uno de mis primeros contactos con los videojuegos.'},
+ {year:2011,title:'Mis primeros años',theme:'Familia · infancia',text:'Continué creciendo rodeado de mi familia, del fútbol y de los videojuegos. No recuerdo acontecimientos concretos de este año, pero forman parte de mis primeros acercamientos a estos intereses.'},
+ {year:2012,title:'Una etapa de mi infancia',theme:'Recuerdos por recuperar',text:'No tengo recuerdos concretos de este año. Prefiero dejar este espacio abierto para completarlo cuando encuentre fotografías o recuerdos de mi familia.',empty:true},
+ {year:2013,title:'Un recuerdo de mi infancia',theme:'Curiosidad · infancia',text:'Conservo una fotografía de 2013 en la que estoy sentado en la cabina de una aeronave. Aunque no recuerdo los detalles de ese momento, la foto me permite recuperar una parte de esta etapa de mi vida. También conservo un video familiar de ese año jugando Mario Kart Wii, uno de mis primeros recuerdos con los videojuegos.'},
+ {year:2014,title:'El fútbol se convierte en mi pasión',theme:'Actividad · videojuegos · colegio',text:'Llegó el Mundial de 2014 y viví la emoción de ver a la Selección Colombia. A los cuatro años comencé a entrenar fútbol seriamente por iniciativa de mi papá. También empecé a jugar videojuegos con más frecuencia y estaba iniciando mis primeros años escolares.'},
+ {year:2015,title:'Mi primera consola',theme:'Videojuegos · fútbol',text:'En Navidad me regalaron mi primera consola propia: una PlayStation 4. Empecé a mejorar en los videojuegos, aunque el fútbol continuaba siendo mi prioridad. En esa época vivía en El Ingenio y me interesaban especialmente los carros, la ciencia ficción, los partidos y los videojuegos.'},
+ {year:2016,title:'Una película que marcó mis ideas',theme:'Creatividad · tecnología · fútbol',text:'Me aficioné mucho a la película Gigantes de acero, hasta el punto de disfrazarme de uno de sus personajes. Años más adelante, esta película sería una inspiración para experimentar con Arduino y planear mi disfraz de Atom. Ese año también seguía jugando fútbol y videojuegos. Una fotografía de 2016 conserva además un recuerdo de mi participación en karate, con uniforme y medalla.'},
+ {year:2017,title:'Mis primeros triunfos',theme:'Actividad · competición',text:'Comenzaron a llegar mis primeros triunfos con Frankie Oviedo. Conseguí medallas y copas en competiciones como Otty y la Liga. También participé en la Carrera de los Colores, otra experiencia física que recuerdo de esa época.'},
+ {year:2018,title:'Un cambio de rumbo deportivo',theme:'Actividad · familia',text:'Probé el karate durante unos meses, pero ese mismo año regresé al fútbol. También celebré mi Primera Comunión y viví con mucha emoción otro Mundial de fútbol.'},
+ {year:2019,title:'Una nueva etapa en Univalle',theme:'Fútbol · videojuegos',text:'Continué jugando fútbol, esta vez en Univalle, donde siguieron llegando triunfos y experiencias deportivas. Al mismo tiempo, los videojuegos iban ocupando cada vez más tiempo entre mis actividades de interés.'},
+ {year:2020,title:'Adaptarme a un mundo diferente',theme:'Actividad · tecnología',text:'La pandemia interrumpió mi práctica habitual del fútbol. Intenté jugar tenis, aunque no llegué a disfrutarlo tanto. Al pasar más tiempo en casa, jugué muchos videojuegos y empecé a relacionarme con el computador de una manera más amplia, no solamente como dispositivo para jugar.'},
+ {year:2021,title:'Volver al deporte y descubrir la tecnología',theme:'Fútbol · videojuegos · tecnología',text:'Cuando comenzaron a retomarse las actividades, me incorporé al equipo de Julián Vásquez desde sus inicios. Continué usando el computador y desarrollando habilidades con los videojuegos. Empecé a verlos no solo como entretenimiento, sino como desafíos personales que quería superar cada fin de semana.'},
+ {year:2022,title:'Un sueño que seguía presente',theme:'Fútbol · colegio',text:'Viví intensamente la expectativa del Mundial de fútbol de 2022. Seguía soñando con llegar a jugar fútbol a nivel profesional y, al mismo tiempo, las exigencias del colegio iban aumentando. Fue una etapa en la que tuve que equilibrar mis intereses con mis responsabilidades académicas.'},
+ {year:2023,title:'Mi etapa en el tenis de mesa',theme:'Actividad · disciplina',text:'El tenis de mesa fue una de mis principales actividades durante este año. Esta etapa forma parte de mi trayectoria en la Liga del Valle, donde desarrollé mis habilidades para competir y llegué a conseguir importantes resultados en torneos.'},
+ {year:2024,title:'De jugar videojuegos a crearlos',theme:'Creatividad · tecnología · actividad',text:'Comencé a investigar cómo podía entrar en el mundo de la programación. Todavía era principiante, pero me entusiasmaba la idea de crear mis propios juegos. Durante la primera mitad del año seguí practicando tenis de mesa y en la segunda retomé el fútbol.'},
+ {year:2025,title:'Nuevas formas de expresarme',theme:'Fútbol · programación · teatro',text:'Hasta mediados del año continué jugando fútbol. Seguí aprendiendo programación y mejoré mucho en el teatro. Descubrí que podía desarrollar habilidades deportivas, tecnológicas y artísticas sin tener que limitarme a una sola de ellas. También participé en el Salsa Show del colegio.'},
+ {year:2026,title:'Ideas que comienzan a convertirse en realidad',theme:'Creatividad · actividad · servicio',text:'Este año he continuado desarrollando mis habilidades en programación, videojuegos, inteligencia artificial y robótica. Publiqué la IA para el Modelo ONU, desarrollé Órbita Cero y empecé a diseñar Botón y cinco mentirosos, además de planear el disfraz de Atom. También participé en teatro, arte, el Salsa Show, experiencias de fútbol y actividades de servicio, como la visita a Cottolengo y el apoyo a Felipe. Inicié la investigación de mi proyecto de robot de sumo con Jose Miguel Gonzales. Todas estas experiencias reflejan distintos aspectos de mi programa CAS.'}
+ ];
+ let selected=0;const nav=document.getElementById('life-nav'),all=document.getElementById('life-all'),toggle=document.getElementById('life-toggle'),previous=document.getElementById('life-prev'),next=document.getElementById('life-next');
+ if(!nav||!all)return;
+ const make=(tag,text,cls)=>{let e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+ const buttons=[];
+ entries.forEach((item,i)=>{let b=make('button',String(item.year));b.type='button';b.setAttribute('aria-label','Año '+item.year);b.dataset.empty=String(!!item.empty);b.addEventListener('click',()=>show(i));nav.append(b);buttons.push(b);let a=make('article',null,item.empty?'is-empty':'');a.append(make('div',String(item.year),'year'),make('h4',item.title),make('p',item.text));all.append(a)});
+ function show(index){selected=Math.max(0,Math.min(entries.length-1,index));let e=entries[selected];buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===selected)));document.getElementById('life-year').textContent=e.year;document.getElementById('life-age').textContent=e.year===2010?'Año de nacimiento':'Edad: '+(e.year-2010)+' años durante el año';document.getElementById('life-theme').textContent=e.theme;document.getElementById('life-title').textContent=e.title;document.getElementById('life-story').textContent=e.text;previous.disabled=selected===0;next.disabled=selected===entries.length-1;window.dispatchEvent(new CustomEvent('cas-life-year',{detail:e.year}));}
+ previous.addEventListener('click',()=>show(selected-1));next.addEventListener('click',()=>show(selected+1));toggle.addEventListener('click',()=>{let state=all.hidden;all.hidden=!state;toggle.setAttribute('aria-expanded',String(state));toggle.textContent=state?'Ocultar todos los años':'Ver todos los años'});
+ nav.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();show(e.key==='Home'?0:e.key==='End'?entries.length-1:selected+(e.key==='ArrowRight'?1:-1));buttons[selected].focus()}});
+ show(0);
+})();
+</script>
+
+<script>window.CAS_EVIDENCE=[{"id":"orbita","kind":"Capturas del producto original · Creatividad","title":"Órbita Cero","description":"Capturas obtenidas al ejecutar el archivo original del arcade, desarrollado a comienzos de diciembre. Se observa el menú, la órbita de tres carriles y el sistema de personalización. La versión original se puede abrir desde aquí, además del minijuego adaptado al recorrido.","photos":[{"data":"media-orbita-photos-1.jpg","caption":"Menú principal de la versión con tienda.","alt":"Menú original de Órbita Cero con Jugar, Opciones, Tienda y Salir."},{"data":"media-orbita-photos-2.jpg","caption":"Partida real: carriles circulares, puntos, obstáculos y diamantes.","alt":"Captura de la partida original ejecutándose."},{"data":"media-orbita-photos-3.jpg","caption":"Tienda: selección de mapas y categorías de personalización.","alt":"Tienda original con diez opciones de mapas y categorías Personaje, Obstáculos y Diamantes."}],"original":true},{"id":"robot","kind":"Fotografías del prototipo · Proyecto CAS","title":"Robot de sumo","description":"Cuatro fotografías que muestran el prototipo físico del proyecto trabajado con Jose Miguel Gonzales. En ellas se aprecia el montaje de las ruedas, el chasis y los componentes del robot.","photos":[{"data":"media-robot-photos-1.webp","caption":"Vista general del prototipo.","alt":"Fotografía aportada del robot de sumo, vista general."},{"data":"media-robot-photos-2.webp","caption":"Segundo ángulo del montaje.","alt":"Fotografía aportada del robot de sumo, segundo ángulo."},{"data":"media-robot-photos-3.webp","caption":"Tercera vista del chasis y sus componentes.","alt":"Fotografía aportada del robot de sumo, tercera vista."},{"data":"media-robot-photos-4.webp","caption":"Vista adicional del prototipo.","alt":"Fotografía aportada del robot de sumo, vista adicional."}],"document":{"label":"Consultar fase de investigación","url":"https://docs.google.com/document/d/1lXZa8G68Sfk2bkLHX77PxqZHhjQ3TKOF/edit"}},{"id":"button","kind":"Código del prototipo · Creatividad","title":"Botón y cinco mentirosos","description":"Fragmentos de archivos reales del proyecto de Unity que conservamos de su etapa inicial. Muestran la prueba del movimiento, agarre físico de objetos y creación de la sala de pruebas. No son evidencia de un multijugador terminado.","code":[{"name":"AgarreDePrueba.cs — movimiento y agarre","text":"\n    private void FixedUpdate()\n    {\n        var teclado = Keyboard.current;\n        Vector3 movimiento = Vector3.zero;\n        if (teclado != null)\n        {\n            movimiento.x = (teclado.dKey.isPressed ? 1 : 0) - (teclado.aKey.isPressed ? 1 : 0);\n            movimiento.z = (teclado.wKey.isPressed ? 1 : 0) - (teclado.sKey.isPressed ? 1 : 0);\n        }\n\n        movimiento = Vector3.ClampMagnitude(movimiento, 1f);\n        jugador.linearVelocity = movimiento * 3f + Vector3.up * jugador.linearVelocity.y;\n        if (movimiento.sqrMagnitude > 0f && agarre == null)\n        {\n            Quaternion objetivo = Quaternion.LookRotation(movimiento);\n            jugador.MoveRotation(Quaternion.RotateTowards(jugador.rotation, objetivo, 720f * Time.fixedDeltaTime));\n        }\n\n        bool extiende = Mouse.current != null && Mouse.current.leftButton.isPressed;\n        var destino = new Vector3(-0.38f, 0.1f, extiende ? 0.88f : 0.2f);\n        mano.localPosition = Vector3.MoveTowards(mano.localPosition, destino, 7f * Time.fixedDeltaTime);\n        if (!extiende && agarre != null)\n        {\n            Destroy(agarre);\n            agarre = null;\n        }\n\n        if (extiende && agarre == null && (superficie.ClosestPoint(mano.position) - mano.position).sqrMagnitude <= 0.04f)\n        {\n            agarre = gameObject.AddComponent<FixedJoint>();\n            agarre.anchor = transform.InverseTransformPoint(mano.position);\n            agarre.connectedBody = caja;\n            agarre.enableCollision = true;"},{"name":"MontarSala.cs — configuración de la sala","text":"        camara.transform.position = new Vector3(0, 5.2f, -7.7f);\n        camara.transform.LookAt(Vector3.up);\n        Pieza(\"Piso\", PrimitiveType.Cube, new Vector3(0, -0.25f, 0), new Vector3(16, 0.5f, 16), new Color(0.27f, 0.31f, 0.36f));\n\n        var jugador = new GameObject(\"Jugador\");\n        jugador.transform.position = new Vector3(0, 1.02f, -1.7f);\n        jugador.AddComponent<CapsuleCollider>();\n        var fisica = jugador.AddComponent<Rigidbody>();\n        fisica.constraints = RigidbodyConstraints.FreezeRotationX | RigidbodyConstraints.FreezeRotationZ;\n        fisica.interpolation = RigidbodyInterpolation.Interpolate;\n\n        var cuerpo = Pieza(\"Cuerpo\", PrimitiveType.Capsule, Vector3.zero, Vector3.one, new Color(0.1f, 0.64f, 0.9f));\n        cuerpo.transform.SetParent(jugador.transform, false);\n        Object.DestroyImmediate(cuerpo.GetComponent<Collider>());\n        var mano = Pieza(\"Mano izquierda\", PrimitiveType.Sphere, new Vector3(-0.38f, 0.1f, 0.2f), Vector3.one * 0.27f, Color.yellow);\n        mano.transform.SetParent(jugador.transform, false);\n        Object.DestroyImmediate(mano.GetComponent<Collider>());\n\n        var caja = Pieza(\"Caja\", PrimitiveType.Cube, new Vector3(-0.38f, 0.55f, 1.4f), Vector3.one * 1.1f, new Color(0.95f, 0.47f, 0.13f));\n        var cajaFisica = caja.AddComponent<Rigidbody>();\n        cajaFisica.mass = 1.5f;\n        cajaFisica.interpolation = RigidbodyInterpolation.Interpolate;\n\n        Pieza(\"Pedestal\", PrimitiveType.Cube, new Vector3(2.4f, 0.45f, 2f), new Vector3(0.8f, 0.9f, 0.8f), Color.gray);\n        Pieza(\"Boton rojo\", PrimitiveType.Cylinder, new Vector3(2.4f, 1f, 2f), new Vector3(0.64f, 0.1f, 0.64f), Color.red);\n\n        var control = jugador.AddComponent<AgarreDePrueba>();\n        control.cameraDePrueba = camara;\n        control.cuerpo = cuerpo.transform;\n        control.mano = mano.transform;\n        control.caja = cajaFisica;\n        if (!EditorSceneManager.SaveScene(escena, ruta))"}]},{"id":"crisis","kind":"Material de preparación · Creatividad","title":"Equipo de Crisis del Modelo ONU","description":"Documento de preparación del simulacro posterior, relacionado con mis responsabilidades dentro del equipo de Crisis. Presenta escenarios ficticios, materiales y objetivos del debate; se conserva como evidencia de planificación, no como fotografía de la presentación de noviembre.","quote":"“Reestablish secure cooperation, making sure to protect the witnesses, sensitive data, the countries’ sovereignty, and human rights.”","document":{"label":"Consultar preparación del simulacro","url":"https://docs.google.com/document/d/1INbshY7nID89K83X5ycY6-DeV7w3RVynx4U2hwdKBZQ/edit"}},{"id":"pemun","kind":"Capturas originales y explicación técnica","title":"IA ONU: asistente de debate","description":"Capturas del asistente en funcionamiento: la página de entrada y una conversación real. El siguiente fragmento es un ejemplo reconstruido del flujo de una consulta, no el código fuente original verificado de la IA.","photos":[{"data":"media-pemun-photos-1.webp","caption":"Pantalla de inicio del asistente IA ONU.","alt":"Pantalla de inicio del asistente IA ONU."},{"data":"media-pemun-photos-2.webp","caption":"Conversación abierta en el asistente, con el cuadro de consulta y la opción de adjuntar documentos.","alt":"Conversación abierta en el asistente, con el cuadro de consulta y la opción de adjuntar documentos."}],"code":[{"name":"Ejemplo ilustrativo: enviar una consulta al asistente (JavaScript)","text":"// Ejemplo didáctico reconstruido; no es el código original.\nasync function consultarIA(pregunta, historial = []) {\n  if (!pregunta.trim()) return;\n  const respuesta = await fetch('/api/chat', {\n    method: 'POST',\n    headers: { 'Content-Type': 'application/json' },\n    body: JSON.stringify({ pregunta, historial })\n  });\n  if (!respuesta.ok) {\n    throw new Error('No se pudo obtener una respuesta');\n  }\n  const datos = await respuesta.json();\n  return datos.respuesta;\n}\n// El servidor recibe la pregunta y el historial,\n// consulta al modelo y devuelve una respuesta."}]},{"id":"fountain","kind":"Fotografías del proceso","title":"Fuente de agua","description":"Fotografías originales del 2 de julio de 2026 que muestran la excavación y un material considerado durante la planificación. El espacio medía aproximadamente 110 × 85 × 30 cm, según mis medidas de ese día. No corresponden a la fuente terminada.","photos":[{"data":"media-fountain-photos-1.jpg","caption":"Excavación inicial del espacio para la fuente.","alt":"Excavación inicial del espacio para la fuente."},{"data":"media-fountain-photos-2.jpg","caption":"Vista más cercana del área excavada.","alt":"Vista más cercana del área excavada."},{"data":"media-fountain-photos-3.jpg","caption":"Material plástico considerado durante la preparación.","alt":"Material plástico considerado durante la preparación."}]},{"id":"felipe","kind":"Testimonio personal","title":"Apoyo a Felipe después del terremoto","description":"Relato personal de Juan Manuel Escobar, recogido en su reflexión CAS de septiembre.","quote":"En septiembre fuimos a apoyar a Felipe, un emprendedor cuyo bar sufrió daños durante el terremoto. Cuando llegamos, él ya estaba recaudando fondos para reparar el local. Mi participación consistió en acompañarlo y ayudarle a reunir dinero para las reparaciones. La verdad, no tuve ninguna dificultad. Lo que más recuerdo es lo sencillo que fue sumarme a lo que Felipe ya estaba haciendo por su negocio.\n\nMe sentí muy orgulloso de haber podido ayudar a Felipe. Ahora que ha pasado un tiempo desde el terremoto, sigo pensando que hicimos bien en ir. Sabíamos lo que le había pasado y teníamos la oportunidad de darle una mano. Para mí era lo que teníamos que hacer."},{"id":"salsa","kind":"Video y libreto originales","title":"Salsa Show","description":"Materiales de la preparación del espectáculo escolar: video de la escena 2 y libreto de la presentación.","attachments":[{"name":"Salsa-Show-escena-2.mp4","mime":"video/mp4","caption":"Video original de la escena 2 (copia optimizada para reproducción)","src":"media-salsa-attachment-1.mp4"},{"name":"Libreto salsodromo.pdf","mime":"application/pdf","caption":"Libreto original del Salsa Show","src":"media-salsa-attachment-2.pdf"}]},{"id":"football","kind":"Fotografías originales del encuentro","title":"Fútbol con los guardas de tránsito de Cali","description":"Tres fotografías reales del partido y del encuentro con el equipo. Se conservan las fotografías originales; las versiones restauradas con IA son únicamente para visualización y pueden contener cambios en detalles pequeños.","photos":[{"data":"media-football-photos-1.webp","caption":"Durante el partido, fotografía original 1.","alt":"Durante el partido, fotografía original 1."},{"data":"media-football-photos-2.webp","caption":"Encuentro y convivencia con el equipo, fotografía original 2.","alt":"Encuentro y convivencia con el equipo, fotografía original 2."},{"data":"media-football-photos-3.webp","caption":"Durante el partido, fotografía original 3.","alt":"Durante el partido, fotografía original 3."}],"editedPhotos":[{"data":"media-football-editedPhotos-1.jpg","caption":"Versión retocada con IA: malla delantera y arquero retirados; no constituye evidencia original.","alt":"Versión retocada con IA: malla delantera y arquero retirados; no constituye evidencia original."},{"data":"media-football-editedPhotos-2.jpg","caption":"Versión retocada con IA: malla delantera retirada y claridad mejorada (2).","alt":"Versión retocada con IA: malla delantera retirada y claridad mejorada (2)."},{"data":"media-football-editedPhotos-3.jpg","caption":"Versión retocada con IA: malla delantera retirada y claridad mejorada (3).","alt":"Versión retocada con IA: malla delantera retirada y claridad mejorada (3)."}]},{"id":"julian","timeline":true,"timelineYears":[2021,2022,2024,2025],"kind":"Trayectoria deportiva · fotografías originales","title":"Mi etapa en Julián Vásquez","description":"Recuerdos de mi etapa en el club de fútbol Julián Vásquez. Las fotografías no tienen fecha exacta confirmada. Las restauraciones con IA están separadas de las evidencias originales.","photos":[{"data":"media-julian-photos-1.webp","caption":"Fotografía original con mi medalla y uniforme de Julián Vásquez.","alt":"Fotografía original con mi medalla y uniforme de Julián Vásquez."},{"data":"media-julian-photos-2.webp","caption":"Fotografía original de mi equipo en la cancha.","alt":"Fotografía original de mi equipo en la cancha."}],"editedPhotos":[{"data":"media-julian-editedPhotos-1.jpg","caption":"Restauración visual con IA de la fotografía 1.","alt":"Restauración visual con IA de la fotografía 1."},{"data":"media-julian-editedPhotos-2.jpg","caption":"Restauración visual con IA de la fotografía 2.","alt":"Restauración visual con IA de la fotografía 2."}]},{"id":"atom","kind":"Boceto conceptual de planificación","title":"Proyecto Atom 2027","description":"Propuesta visual generada con IA a partir de mis referencias de Atom y de las ideas de diseño que he desarrollado. Sirve para planificar el aspecto, las piezas removibles, sujeción, ventilación y tamaño aproximado; no es una fotografía del disfraz construido ni un plano de ingeniería certificado.","photos":[{"data":"media-atom-photos-1.png","caption":"Lámina de planificación generada con IA, basada en las referencias de Atom. Medidas por validar.","alt":"Lámina de planificación generada con IA, basada en las referencias de Atom. Medidas por validar."}]},{"id":"infancia-2010-2011","timeline":true,"timelineYears":[2010,2011],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Mis primeros años · 2010–2011","description":"Dos fotografías familiares de mis primeros años de vida, correspondientes al período 2010–2011.","photos":[{"data":"media-infancia-2010-2011-photos-1.webp","caption":"Fotografía de mis primeros años.","alt":"Fotografía de mis primeros años."},{"data":"media-infancia-2010-2011-photos-2.webp","caption":"Otro recuerdo de mi infancia, mientras exploraba mis juguetes.","alt":"Otro recuerdo de mi infancia, mientras exploraba mis juguetes."}]},{"id":"infancia-2013","timeline":true,"timelineYears":[2013],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Recuerdo de 2013","description":"Una fotografía familiar de mi infancia, en la cabina de una aeronave.","photos":[{"data":"media-infancia-2013-photos-1.webp","caption":"Fotografía original de 2013.","alt":"Fotografía original de 2013."}]},{"id":"infancia-2014","timeline":true,"timelineYears":[2014],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Recuerdo de 2014","description":"Una fotografía de mi infancia con la camiseta de la Selección Colombia, sentado en una motocicleta exhibida.","photos":[{"data":"media-infancia-2014-photos-1.webp","caption":"Fotografía original de 2014.","alt":"Fotografía original de 2014."}]},{"id":"futbol-2014-2015","timeline":true,"timelineYears":[2014,2015],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Mis primeros años en el fútbol · 2014–2015","description":"Recuerdos de mis primeros años en el fútbol, con uniformes, medallas y guantes de arquero. Las fechas exactas no están confirmadas.","photos":[{"data":"media-futbol-2014-2015-photos-1.webp","caption":"Fotografía original, aproximadamente entre 2014 y 2015.","alt":"Fotografía original, aproximadamente entre 2014 y 2015."},{"data":"media-futbol-2014-2015-photos-2.webp","caption":"Otro recuerdo de mis inicios, con guantes de arquero y una medalla; aproximadamente 2014–2015.","alt":"Otro recuerdo de mis inicios, con guantes de arquero y una medalla; aproximadamente 2014–2015."}]},{"id":"futbol-2015","timeline":true,"timelineYears":[2015],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Mi equipo de fútbol en 2015","description":"Fotografía grupal de mi equipo durante mi etapa en la escuela de fútbol Franky Oviedo.","photos":[{"data":"media-futbol-2015-photos-1.webp","caption":"Fotografía original del equipo, 2015.","alt":"Fotografía original del equipo, 2015."}]},{"id":"karate-2016","timeline":true,"timelineYears":[2016],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Un recuerdo del karate · 2016","description":"Fotografía de mi infancia con uniforme de karate y una medalla.","photos":[{"data":"media-karate-2016-photos-1.webp","caption":"Fotografía original de 2016.","alt":"Fotografía original de 2016."}]},{"id":"karate-2015-2016","timeline":true,"timelineYears":[2015,2016],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Mis primeros recuerdos del karate · 2015–2016","description":"Una fotografía en una actividad de karate con otros participantes. El año exacto se encuentra por confirmar.","photos":[{"data":"media-karate-2015-2016-photos-1.webp","caption":"Fotografía original, aproximadamente entre 2015 y 2016.","alt":"Fotografía original, aproximadamente entre 2015 y 2016."}]},{"id":"recuerdo-delfin","timeline":true,"timelineYears":[],"decoration":true,"kind":"Recuerdos de mi historia · fotografías originales","title":"Un recuerdo de mi infancia","description":"Un encuentro con un delfín.","photos":[{"data":"media-recuerdo-delfin-photos-1.webp","caption":"Recuerdo de infancia · Fecha sin confirmar.","alt":"Recuerdo de infancia · Fecha sin confirmar."}]},{"id":"madrid-2023-2024","timeline":true,"timelineYears":[2023,2024],"decoration":false,"kind":"Recuerdos de mi historia · fotografías originales","title":"Mi pasión por el fútbol · 2023–2024","description":"Recuerdo junto al escudo del Real Madrid, con la camiseta del equipo. El año exacto está por confirmar.","photos":[{"data":"media-madrid-2023-2024-photos-1.webp","caption":"Fotografía original, aproximadamente entre 2023 y 2024.","alt":"Fotografía original, aproximadamente entre 2023 y 2024."}]},{"id":"mario-kart-2013","timeline":true,"timelineYears":[2013],"kind":"Video familiar original","title":"Mis primeros videojuegos · 2013","description":"Recuerdo de mi infancia jugando Mario Kart Wii en 2013.","attachments":[{"name":"Juan jugando mario kart wii.mp4","mime":"video/mp4","caption":"Video familiar original de 2013","src":"media-mario-kart-2013-attachment-1.mp4"}]}]</script>
+<script>
+(function(){
+ const data=window.CAS_EVIDENCE||[], byId=Object.fromEntries(data.map(x=>[x.id,x]));
+ const light=document.createElement('dialog');light.className='evidence-lightbox';light.setAttribute('aria-label','Evidencia ampliada');let head=document.createElement('header'),lab=document.createElement('strong'),exit=document.createElement('button');exit.type='button';exit.textContent='Cerrar ×';head.append(lab,exit);let pic=document.createElement('img'),cap=document.createElement('p');light.append(head,pic,cap);document.body.append(light);exit.onclick=()=>light.close();light.addEventListener('click',e=>{if(e.target===light)light.close()});
+ const element=(tag,cls,txt)=>{let node=document.createElement(tag);if(cls)node.className=cls;if(txt!==undefined)node.textContent=txt;return node};
+ function display(item,compact=false){
+  let card=element('article','evidence-card'+(item.photos?.length?' photo-card':''));card.append(element('div','evidence-kind',item.kind),element('h3','',item.title),element('p','',item.description));
+  if(item.photos?.length){let gallery=element('div','evidence-photos');for(let p of item.photos){let fig=element('figure'),b=element('button'),im=element('img');b.type='button';b.setAttribute('aria-label','Ampliar: '+p.caption);im.src=p.data;im.alt=p.alt||p.caption;im.loading='lazy';b.append(im);b.onclick=()=>{lab.textContent=item.title;pic.src=p.data;pic.alt=im.alt;cap.textContent=p.caption;light.showModal()};fig.append(b,element('figcaption','',p.caption));gallery.append(fig)}card.append(gallery)}
+  if(item.editedPhotos?.length){let d=element('details','evidence-code');d.append(element('summary','','Ver versiones retocadas con IA (no originales)'));let g=element('div','evidence-photos');for(let p of item.editedPhotos){let fig=element('figure'),b=element('button'),im=element('img');b.type='button';b.setAttribute('aria-label','Ampliar: '+p.caption);im.src=p.data;im.alt=p.alt||p.caption;im.loading='lazy';b.append(im);b.onclick=()=>{lab.textContent=item.title;pic.src=p.data;pic.alt=im.alt;cap.textContent=p.caption;light.showModal()};fig.append(b,element('figcaption','',p.caption));g.append(fig)}d.append(g);card.append(d)}
+  if(item.code){for(let src of item.code){let d=element('details','evidence-code'),sum=element('summary','',src.name),pre=element('pre'),code=element('code','',src.text);pre.append(code);d.append(sum,pre);card.append(d)}}
+  if(item.quote)card.append(element('blockquote','evidence-quote',item.quote));
+  let actions=element('div','evidence-actions');
+  if(item.original){let b=element('button','','Jugar versión original →');b.type='button';b.onclick=()=>{if(document.getElementById('reflection-dialog').open)document.getElementById('reflection-dialog').close();launch('orbita',true)};actions.append(b)}
+  if(item.document){let a=element('a','',item.document.label);a.href=item.document.url;a.target='_blank';a.rel='noopener';actions.append(a)}
+  if(item.attachments){
+    for(let a of item.attachments){
+      const box=element('div','evidence-attachment');
+      box.append(element('strong','',a.caption));
+      const b=element('button','',a.mime.startsWith('video/')?'Reproducir video':'Abrir libreto PDF');b.type='button';
+      function url(){if(a.src)return new URL(a.src,location.href).href;if(!a.objectURL){const bytes=Uint8Array.from(atob(a.data),c=>c.charCodeAt(0));a.objectURL=URL.createObjectURL(new Blob([bytes],{type:a.mime}));}return a.objectURL;}
+      b.onclick=()=>{if(a.mime.startsWith('video/')){let v=element('video','evidence-video');v.controls=true;v.playsInline=true;v.preload='metadata';v.src=url();box.append(v);b.remove();v.play().catch(()=>{});}else{window.open(url(),'_blank','noopener');}};
+      box.append(b);
+      let dl=element('button','','Descargar archivo');dl.type='button';dl.onclick=()=>{let l=element('a');l.href=url();l.download=a.name;l.click();};box.append(dl);card.append(box);
+    }
+  }
+  if(actions.childNodes.length)card.append(actions);
+  return card;
+ }
+ const dest=document.getElementById('evidence-gallery');for(let item of data){if(item.decoration){const profile=document.querySelector('.bio-profile'); if(profile&&item.photos?.length){const p=item.photos[0],fig=element('figure','bio-memory'),b=element('button'),im=element('img');b.type='button';b.setAttribute('aria-label','Ampliar: '+item.title);im.src=p.data;im.alt=item.description;im.loading='lazy';b.append(im);b.onclick=()=>{lab.textContent=item.title;pic.src=p.data;pic.alt=im.alt;cap.textContent=p.caption;light.showModal()};fig.append(b,element('figcaption','',item.title+' · Fecha sin confirmar'));profile.append(fig);}continue;}if(item.timelineYears?.length)continue;const place=item.timeline?document.getElementById('life-evidence-gallery'):dest;(place||dest).append(display(item));}
+ const timelineDest=document.getElementById('life-year-evidence');
+ function renderLife(year){if(!timelineDest)return;const items=data.filter(x=>x.timelineYears?.includes(Number(year)));timelineDest.replaceChildren();timelineDest.hidden=!items.length;for(const item of items)timelineDest.append(display(item));}
+ window.addEventListener('cas-life-year',e=>renderLife(e.detail));renderLife(document.getElementById('life-year')?.textContent);
+
+ window.appendCASEvidence=(target,id)=>{if(!byId[id])return;let wrap=element('section','evidence-in-reflection');wrap.append(element('div','eyebrow','Evidencias de la experiencia'),display(byId[id],true));target.append(wrap)};
+})();
+
+</script>
+</body></html>
